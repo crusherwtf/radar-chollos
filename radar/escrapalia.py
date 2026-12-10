@@ -104,11 +104,15 @@ def evaluar(x, ahora=None):
     if not cat:
         return None
     puja = float(x.get("nextBid") or 0)
-    if cat[0] != "tesla" and puja > F.PUJA_MAX:
-        return None
     uds = max(int(x.get("units") or 1), 1)
+    mega = False
+    if cat[0] != "tesla" and puja > F.PUJA_MAX:
+        # aún sin ficha: se supone comisión ~12,4 % + IVA 21 % (lo peor habitual en Escrapalia)
+        mega = F.megachollo(x.get("name", ""), cat[0], puja, uds, V.coste(1, 12.39, 21))
+        if not mega:
+            return None
     return {"categoria": cat[0], "etiqueta": cat[1], "puja": puja, "uds": uds, "por_ud": puja / uds,
-            "termino": F.termino(x.get("name", ""), cat[0])}
+            "termino": F.termino(x.get("name", ""), cat[0]), "mega": mega}
 
 
 def _eur(n):
@@ -132,7 +136,8 @@ def texto_lote(x, ev, det=None):
     f = fin(x)
     loc = x.get("location") or {}
     lugar = ", ".join(v for v in (loc.get("city"), loc.get("province")) if v)
-    lin = [f"{ev['etiqueta']} · <b>Escrapalia</b>",
+    lin = (["💎 <b>MEGACHOLLO</b> (pasa de 1.000 €, pero el beneficio estimado es altísimo)"] if ev.get("mega") else []) + [
+           f"{ev['etiqueta']} · <b>Escrapalia</b>",
            f"📝 {H.escape(x.get('name', '').strip())}",
            f"💶 Próxima puja <b>{_eur(ev['puja'])}</b>"
            + (f" · {ev['uds']} uds ({_eur(ev['por_ud'])}/ud)" if ev["uds"] > 1 else "")

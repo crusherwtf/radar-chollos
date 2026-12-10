@@ -55,6 +55,12 @@
    "donde": "assets/avatar.svg → assets/avatar.png; radar/telegram.py::poner_foto",
    "que_debe_pasar": "se sube con setMyProfilePhoto solo si cambia la imagen",
    "pruebas": "log del workflow: «foto de perfil: True»"
+  },
+  {
+   "nombre": "Megachollo por encima de 1.000 €",
+   "donde": "radar/filtros.py::megachollo (BOE y Escrapalia)",
+   "que_debe_pasar": "lo que pasa de 1.000 € solo avisa si la reventa mínima de la tabla es ≥2× lo que pagas y ganas ≥1.000 €, o (sin modelo en la tabla) si el BOE sale al ≤10 % de la tasación con ≥5.000 € de diferencia; lleva la etiqueta 💎 MEGACHOLLO",
+   "pruebas": "tests/test_radar.py::Megachollo"
   }
  ],
  "pendiente": []

@@ -5,6 +5,11 @@ de coches, SOLO Tesla (sin límite de precio)."""
 import re
 
 PUJA_MAX = 1000          # € de puja mínima para todo lo que no sea Tesla
+# Excepción «megachollo»: por encima de PUJA_MAX solo entra si el beneficio estimado es altísimo
+MEGA_MULT = 2.0          # la reventa mínima (tabla verificada) es al menos el doble de lo que pagas
+MEGA_MARGEN = 1000       # y ganas al menos 1.000 €
+MEGA_RATIO_BOE = 0.10    # o, sin modelo en la tabla: el BOE sale al 10 % o menos de su tasación…
+MEGA_DIF_BOE = 5000      # …y la diferencia con la tasación es de 5.000 € o más
 CHOLLO_FUERTE = 0.25     # puja mínima ≤ 25 % del valor de subasta → 🔥
 
 # (clave, etiqueta, regex). El orden importa: gana la primera que encaje.
@@ -73,12 +78,25 @@ def evaluar(gen, b, tipo):
     if not cat:
         return None
     puja, val = puja_minima(gen, b), valor(gen, b)
-    if cat[0] != "tesla" and puja is not None and puja > PUJA_MAX:
-        return None
     ratio = (puja / val) if (puja and val) else None
+    mega = False
+    if cat[0] != "tesla" and puja is not None and puja > PUJA_MAX:
+        mega = megachollo(desc, cat[0], puja, val=val)
+        if not mega:
+            return None
     # sin puja mínima no es 🔥 automático: en subastas judiciales el juzgado puede no aprobar una puja muy baja
     return {"categoria": cat[0], "etiqueta": cat[1], "puja": puja, "valor": val, "ratio": ratio,
-            "fuerte": ratio is not None and ratio <= CHOLLO_FUERTE, "termino": termino(desc, cat[0])}
+            "fuerte": ratio is not None and ratio <= CHOLLO_FUERTE, "termino": termino(desc, cat[0]), "mega": mega}
+
+
+def megachollo(texto, categoria, puja, uds=1, factor=1.0, val=None):
+    """¿Merece la pena avisar aunque pase de PUJA_MAX? Solo si el beneficio estimado es altísimo."""
+    from . import valor as V
+    coste = puja * factor
+    r = V.reventa(texto, uds, None, categoria)
+    if r:
+        return r[0] >= MEGA_MULT * coste and r[0] - coste >= MEGA_MARGEN
+    return bool(val) and puja <= MEGA_RATIO_BOE * val and val - puja >= MEGA_DIF_BOE
 
 
 _VACIAS = {"de", "del", "la", "el", "con", "en", "y", "modelo", "marca", "ref", "rf", "color", "tipo", "un", "una",

@@ -262,3 +262,22 @@ class PujaMaxima(unittest.TestCase):
         # reventa mínima 125 €, sin comisión: máx 100 €; con 12,39 % + 21 % IVA: ~73,5 €
         self.assertAlmostEqual(V.puja_maxima(125), 100)
         self.assertAlmostEqual(V.puja_maxima(125, V.coste(1, 12.39, 21)), 100 / 1.1239 / 1.21, places=4)
+
+
+class Megachollo(unittest.TestCase):
+    def test_boe_mas_de_1000_solo_si_beneficio_altisimo(self):
+        from radar import filtros as F
+        gen = {}
+        rolex = {"_clase": "Bien 1 - Mueble", "Descripción": "Reloj Rolex Submariner acero",
+                 "Puja mínima": "1.500,00 €", "Valor Subasta": "4.000,00 €"}
+        ev = F.evaluar(gen, rolex, "M")      # tabla: reventa mín. 9.500 € ≥ 2 × 1.500 y gana > 1.000 €
+        self.assertTrue(ev and ev["mega"])
+        caro = dict(rolex, **{"Puja mínima": "6.000,00 €"})   # 9.500 < 2 × 6.000
+        self.assertIsNone(F.evaluar(gen, caro, "M"))
+        joya = {"_clase": "Bien 1 - Mueble", "Descripción": "Monedas de oro Krugerrand",
+                "Puja mínima": "1.200,00 €", "Valor Subasta": "20.000,00 €"}   # 6 % de la tasación, +18.800 €
+        self.assertTrue(F.evaluar(gen, joya, "M")["mega"])
+        flojo = dict(joya, **{"Valor Subasta": "5.000,00 €"})
+        self.assertIsNone(F.evaluar(gen, flojo, "M"))
+        normal = dict(rolex, **{"Puja mínima": "500,00 €"})
+        self.assertFalse(F.evaluar(gen, normal, "M")["mega"])

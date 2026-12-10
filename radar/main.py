@@ -59,7 +59,8 @@ def texto_aviso(id_sub, gen, b, ev, item):
     lugar = ", ".join(x for x in (b.get("Localidad", "").title(), b.get("Provincia", "")) if x)
     lote = f" · lote {b['_lote_n']}" if b.get("_lote") else ""
     lin = [
-        ("🔥 <b>CHOLLO FUERTE</b>\n" if ev["fuerte"] else "") + f"{ev['etiqueta']} · subasta {boe.origen(id_sub)}{lote}",
+        ("💎 <b>MEGACHOLLO</b> (pasa de 1.000 €, pero el beneficio estimado es altísimo)\n" if ev.get("mega") else "")
+        + ("🔥 <b>CHOLLO FUERTE</b>\n" if ev["fuerte"] else "") + f"{ev['etiqueta']} · subasta {boe.origen(id_sub)}{lote}",
         f"📝 {corto}",
         (f"💶 <b>Sin puja mínima</b> · valor de subasta {euros(ev['valor'])} (el juzgado puede no aprobar pujas "
          f"muy bajas)" if ev["puja"] == 0 else
