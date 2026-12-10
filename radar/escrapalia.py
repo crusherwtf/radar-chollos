@@ -143,7 +143,7 @@ def texto_lote(x, ev, det=None):
     if det.get("estado"):
         lin.append(f"🏷️ {det['estado']}" + (f" · apariencia {det['apariencia']}" if det.get("apariencia") else ""))
     rv = V.linea_reventa(f"{x.get('name', '')} {det.get('descripcion', '')[:300]}", ev["uds"], det.get("estado"),
-                         _coste(ev, det), ev["categoria"])
+                         _coste(ev, det), ev["categoria"], V.coste(1, det.get("prima"), det.get("iva")))
     if rv:
         lin.append(rv)
     if lugar:
@@ -192,6 +192,8 @@ def texto_evento(grupo, detalles=None):
             c = _coste(ev, det)
             linea += f" → te cuesta {V.eur(c)}"
             r = V.reventa(f"{x.get('name', '')} {det.get('descripcion', '')[:300]}", ev["uds"], det.get("estado"), ev["categoria"])
+            if r:
+                linea += f", puja máx. rentable {V.eur(V.puja_maxima(r[0], V.coste(1, det.get('prima'), det.get('iva'))))}"
             if r:
                 linea += f", reventa ~{V.eur(r[0])}"
         lin.append(linea)

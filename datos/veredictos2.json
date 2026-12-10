@@ -1,0 +1,142 @@
+[
+ {
+  "modelo": "Samsung Galaxy A36 5G",
+  "verificado": false,
+  "motivo": "descartado por revisión: precio de devolución MediaMarkt (256 GB) por encima del precio nuevo visto (~270 €)"
+ },
+ {
+  "modelo": "Samsung Galaxy A56 5G",
+  "verificado": false,
+  "motivo": "descartado por revisión: reacondicionado ≥ precio nuevo visto (~279-364 €); no es precio de reventa real"
+ },
+ {
+  "modelo": "Samsung Galaxy A35",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Samsung Galaxy A55",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Samsung Galaxy S24",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Samsung Galaxy S25",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "iPhone 16 (128GB)",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "iPhone 16 Pro (128GB)",
+  "verificado": false,
+  "motivo": "usado_max por encima del precio visto +10 %"
+ },
+ {
+  "modelo": "MacBook Air M1",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "MacBook Air M2",
+  "verificado": false,
+  "motivo": "usado_max por encima del precio visto +10 %"
+ },
+ {
+  "modelo": "MacBook Air M3",
+  "verificado": false,
+  "motivo": "usado_max por encima del precio visto +10 %"
+ },
+ {
+  "modelo": "MacBook Pro 14 M1 Pro",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "MacBook Pro 14 M3",
+  "verificado": false,
+  "motivo": "usado_max por encima del precio visto +10 %"
+ },
+ {
+  "modelo": "Mac mini M2",
+  "verificado": false,
+  "motivo": "usado_max por encima del precio visto +10 %"
+ },
+ {
+  "modelo": "Mac mini M4",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "iMac 24\" M1",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "iPad 10ª gen",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "iPad Air M2",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Apple Watch Series 9",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "AirPods Pro 2",
+  "verificado": false,
+  "motivo": "descartado por revisión: 279-299 € de MediaMarkt frente a 179-181 € en Swappie/Back Market; precio de tienda, no de reventa"
+ },
+ {
+  "modelo": "PS5 estándar (disco)",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Nintendo Switch OLED",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "DJI Mini 4 Pro",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Dyson V15 Detect",
+  "verificado": false,
+  "motivo": "descartado por revisión: solo devoluciones con precio de tienda"
+ },
+ {
+  "modelo": "Cartier Tank Solo",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Breitling Superocean",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Tesla Model Y (2022-2024)",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Tesla Model S (2016-2019)",
+  "verificado": true,
+  "motivo": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ }
+]

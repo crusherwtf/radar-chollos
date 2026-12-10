@@ -254,3 +254,11 @@ class ReglasDeDatos(unittest.TestCase):
                             e["modelo"])
             self.assertLessEqual(e["usado_min"], e["usado_max"], e["modelo"])
             re.compile(e["patron"])
+
+
+class PujaMaxima(unittest.TestCase):
+    def test_puja_maxima_con_comision_e_iva(self):
+        from radar import valor as V
+        # reventa mínima 125 €, sin comisión: máx 100 €; con 12,39 % + 21 % IVA: ~73,5 €
+        self.assertAlmostEqual(V.puja_maxima(125), 100)
+        self.assertAlmostEqual(V.puja_maxima(125, V.coste(1, 12.39, 21)), 100 / 1.1239 / 1.21, places=4)

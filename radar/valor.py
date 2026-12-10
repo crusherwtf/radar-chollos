@@ -76,7 +76,15 @@ def eur(n):
     return f"{n:,.0f} €".replace(",", ".")
 
 
-def linea_reventa(texto, uds, estado, coste_total, categoria=None):
+MARGEN_OBJETIVO = 0.25   # ganar al menos un 25 % sobre lo pagado
+
+
+def puja_maxima(reventa_min, factor=1.0):
+    """Puja más alta con la que, pagando comisión e IVA (factor = coste por € pujado), aún ganas un 25 %."""
+    return reventa_min / (1 + MARGEN_OBJETIVO) / (factor or 1.0)
+
+
+def linea_reventa(texto, uds, estado, coste_total, categoria=None, factor=1.0):
     """Línea «💰 Reventa…» para el aviso, o '' si el modelo no está en la tabla."""
     r = reventa(texto, uds, estado, categoria)
     if not r:
@@ -86,4 +94,5 @@ def linea_reventa(texto, uds, estado, coste_total, categoria=None):
     margen = lo - coste_total
     signo = "🟢" if margen > 0.25 * max(coste_total, 1) else "🟡" if margen > 0 else "🔴"
     return (f"💰 Reventa estimada {rango} ({e['modelo']}{', ' + str(uds) + ' uds' if uds > 1 else ''}) → "
-            f"{signo} margen mín. aprox. <b>{eur(margen)}</b> pagando la puja de salida")
+            f"{signo} margen mín. aprox. <b>{eur(margen)}</b> pagando la puja de salida. "
+            f"Para ganar ≥25 %, no pujes más de <b>{eur(puja_maxima(lo, factor))}</b>")

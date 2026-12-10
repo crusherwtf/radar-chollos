@@ -41,13 +41,13 @@
   {
    "nombre": "Estado, coste real, envío y reventa",
    "donde": "radar/valor.py (+ escrapalia.parse_detalle)",
-   "que_debe_pasar": "cada aviso dice el estado (nuevo/usado/parado/no funciona; los que no funcionan se descartan), el coste con comisión e IVA (Escrapalia), si hay envío o es recogida, y la reventa estimada solo si el modelo está en datos/precios_reventa.json",
+   "que_debe_pasar": "cada aviso dice el estado (nuevo/usado/parado/no funciona; los que no funcionan se descartan), el coste con comisión e IVA (Escrapalia), si hay envío o es recogida, y la reventa estimada solo si el modelo está en datos/precios_reventa.json; además, la puja máxima con la que aún se gana un 25 % tras comisión e IVA",
    "pruebas": "tests/test_radar.py::Valor, ReglasDeDatos"
   },
   {
    "nombre": "Tabla de precios de reventa",
    "donde": "datos/precios_reventa.json (borrador + veredictos → scripts/aplicar_verificacion.py)",
-   "que_debe_pasar": "la crea un agente desde fuentes públicas y la verifica otro agente sin ver su razonamiento; solo entra lo verificado (14 de 42 el 10-dic-2026)",
+   "que_debe_pasar": "la crea un agente desde fuentes públicas y la verifica otro agente sin ver su razonamiento; solo entra lo verificado y nada cuyo usado supere al precio nuevo (33 modelos el 10-dic-2026)",
    "pruebas": "tests/test_radar.py::ReglasDeDatos"
   },
   {

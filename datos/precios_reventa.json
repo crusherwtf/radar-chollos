@@ -294,5 +294,395 @@
   "nota": "Para Model 3 filtrar el año por el título o la matrícula, el patrón no lo distingue. Performance: ~29.990 € en Wallapop.",
   "verificado": true,
   "verificacion": "carnovo (https://carnovo.com/es/stock/tesla/model-3): 2019 Estándar Plus RWD 98.949 km a 22.290 €; 2019 Gran Autonomía AWD 21.290 €. El anuncio del JSON (20.990 €) no aparece hoy, pero la diferencia es menor del 20 %. Horquilla 19.000-24.000 cumple."
+ },
+ {
+  "modelo": "Samsung Galaxy A35",
+  "patron": "\\bgalaxy\\s*a35\\b|\\bsamsung\\s*a35\\b|sm-?a356",
+  "categoria": "electronica",
+  "usado_min": 210,
+  "usado_max": 320,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.mediamarkt.es/es/brand/samsung/smartphones/samsung-galaxy-a/samsung-galaxy-a35",
+    "precio_visto": "Excelente 264,32 € (Foxway) y 310,07 € (Ringy); reacondicionado desde 216,66 €"
+   }
+  ],
+  "nota": "128 GB.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Samsung Galaxy A55",
+  "patron": "\\bgalaxy\\s*a55\\b|\\bsamsung\\s*a55\\b|sm-?a556",
+  "categoria": "electronica",
+  "usado_min": 270,
+  "usado_max": 460,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.mediamarkt.es/es/brand/samsung/smartphones/samsung-galaxy-a/samsung-galaxy-a55",
+    "precio_visto": "Excelente 128 GB: 284 / 289 / 290,41 €; 256 GB: 370 € Excelente, 378 € Bueno, 457 € Excelente"
+   },
+   {
+    "url": "https://www.mediamarkt.es/es/product/_movil-samsung-galaxy-a55-5g-violeta-256-gb-8-gb-ram-66-exynos-1480-android-138612966.html",
+    "precio_visto": "412 € Bueno, 256 GB (flipBack)"
+   }
+  ],
+  "nota": "128 GB sobre 285-290 €, 256 GB sobre 370-460 €.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Samsung Galaxy S24",
+  "patron": "\\bgalaxy\\s*s24(?!\\s*(?:ultra|\\+|plus|fe))|\\bsamsung\\s*s24(?!\\s*(?:ultra|\\+|plus|fe))",
+  "categoria": "electronica",
+  "usado_min": 340,
+  "usado_max": 490,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.mediamarkt.es/es/brand/samsung/smartphones/samsung-galaxy-s24/galaxy-s24",
+    "precio_visto": "128 GB Excelente 407,81 € (Virello) y 407,82 € (Foxway); reacondicionado desde 362,99 €; 256 GB desde 409-482 €, Foxway Excelente 487,97 €"
+   }
+  ],
+  "nota": "128 GB sobre 363-432 €, 256 GB sobre 409-488 €.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Samsung Galaxy S25",
+  "patron": "\\bgalaxy\\s*s25(?!\\s*(?:ultra|\\+|plus|fe|edge))|\\bsamsung\\s*s25(?!\\s*(?:ultra|\\+|plus|fe|edge))",
+  "categoria": "electronica",
+  "usado_min": 460,
+  "usado_max": 620,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.mediamarkt.es/es/brand/samsung/smartphones/samsung-galaxy-s25",
+    "precio_visto": "Reacondicionado desde 506 € (128 GB), 511, 516 €; 256 GB desde 591,83 y 615 €"
+   }
+  ],
+  "nota": "Son precios 'desde' (mínimos de ficha). El estado no consta.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "iPhone 16 (128GB)",
+  "patron": "iphone\\s*16(?!\\s*(?:pro|plus|e\\b|\\d))",
+  "categoria": "apple",
+  "usado_min": 560,
+  "usado_max": 700,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://swappie.com/es/iphone/iphone-16/iphone-16-128gb-ultramarino/",
+    "precio_visto": "589 € (antes 609 €), 128 GB, estado Satisfactorio"
+   },
+   {
+    "url": "https://www.mediamarkt.es/es/brand/apple/iphone/iphone-16",
+    "precio_visto": "Reacondicionado desde 648,61 / 654 / 661,24 / 678,99 / 681,95 / 682,08 € (128 GB)"
+   }
+  ],
+  "nota": "Swappie con oferta de Navidad. MediaMarkt tiene precio nuevo de 929-939 €.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "MacBook Air M1",
+  "patron": "macbook\\s*air.{0,40}\\bm1\\b|macbook\\s*air.{0,20}2020",
+  "categoria": "apple",
+  "usado_min": 500,
+  "usado_max": 700,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.mediamarkt.es/es/category/macbooks-reacondicionados-111521.html",
+    "precio_visto": "M1 8 GB/256 GB Excelente 585 € y 609 €; M1 8 GB/512 GB Excelente 669 €"
+   }
+  ],
+  "nota": "Base 8/256.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "MacBook Pro 14 M1 Pro",
+  "patron": "macbook\\s*pro.{0,40}\\b14\\b.{0,40}m1\\s*pro|macbook\\s*pro.{0,40}m1\\s*pro.{0,40}\\b14\\b",
+  "categoria": "apple",
+  "usado_min": 950,
+  "usado_max": 1150,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.mediamarkt.es/es/search.html?query=macbook%20pro%2014%20m1%20pro%20reacondicionado",
+    "precio_visto": "M1 Pro 16 GB/512 GB Bueno 1.049 € y 1.099 €; 16 GB/1 TB 1.159 €"
+   }
+  ],
+  "nota": "Base 16/512. Las configuraciones mayores suben hasta 1.549 €.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Mac mini M4",
+  "patron": "mac\\s*mini.{0,30}\\bm4\\b(?!\\s*pro)",
+  "categoria": "apple",
+  "usado_min": 700,
+  "usado_max": 890,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.mediamarkt.es/es/brand/apple/mac/mac-mini",
+    "precio_visto": "M4 16/512 Excelente 849 € (Okamac); M4 16/256 839,92 € (ATELPO)"
+   }
+  ],
+  "nota": "Según la ficha, el M4 16/256 de ATELPO lleva 'Android' en el título, lo que es un error de la ficha.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "iMac 24\" M1",
+  "patron": "imac.{0,30}\\bm1\\b",
+  "categoria": "apple",
+  "usado_min": 850,
+  "usado_max": 1100,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.mediamarkt.es/es/category/imacs-reacondicionados-111522.html",
+    "precio_visto": "M1 24\" 16/256 Excelente 939 €; M1 24\" 8/256 Excelente 1.099 €"
+   }
+  ],
+  "nota": "Dos precios.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "iPad 10ª gen",
+  "patron": "ipad\\s*(?:10(?:\\s*(?:ª|a|th|º))?\\s*gen\\w*|10\\b|2022\\b)",
+  "categoria": "apple",
+  "usado_min": 330,
+  "usado_max": 480,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.mediamarkt.es/es/category/ipads-reacondicionados-111523.html",
+    "precio_visto": "10ª gen 64 GB Wi-Fi+Cell Bueno 363,70 €"
+   },
+   {
+    "url": "https://www.mediamarkt.es/es/product/_reacondicionado-apple-ipad-2022-10a-gen-64-gb-azul-wifi-109-retina-chip-a14-bionic-ipados-16-1549607.html",
+    "precio_visto": "429 € Muy bueno, 64 GB Wi-Fi"
+   },
+   {
+    "url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-apple-ipad-2022-10agen-256-gb-azul-wifi-109-retina-chip-a14-bionic-ipados-18-cable-de-carga-usbc-1593312.html",
+    "precio_visto": "569 € Muy bueno, 256 GB"
+   }
+  ],
+  "nota": "Pensado para la versión de 64 GB. La de 256 GB va a 569 €.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "iPad Air M2",
+  "patron": "ipad\\s*air.{0,30}\\bm2\\b|ipad\\s*air.{0,15}2024",
+  "categoria": "apple",
+  "usado_min": 640,
+  "usado_max": 900,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.mediamarkt.es/es/product/_tablet-apple-ipad-air-azul-128-gb-13-8-gb-ram-apple-mm2-ipados-142456677.html",
+    "precio_visto": "13\" 128 GB Muy bueno 733 €, Bueno 712 € (asgoodasnew)"
+   },
+   {
+    "url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-apple-ipad-air-2024-256-gb-purpura-13-wifi-pantalla-liquid-retina-10gpu-chip-m2-1588395.html",
+    "precio_visto": "917,15 € Muy bueno, 13\" 256 GB (antes 1.079 €)"
+   }
+  ],
+  "nota": "13\" Wi-Fi.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Apple Watch Series 9",
+  "patron": "apple\\s*watch\\s*(?:series\\s*|serie\\s*|s)9\\b",
+  "categoria": "apple",
+  "usado_min": 230,
+  "usado_max": 360,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.mediamarkt.es/es/brand/apple/apple-watch/watch-serie-9",
+    "precio_visto": "Muy bueno 238 € y 245 €; Excelente 255 €, 272,90 €, 351,50 €; Muy bueno 345 €"
+   }
+  ],
+  "nota": "GPS, aluminio, 41 y 45 mm.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "PS5 estándar (disco)",
+  "patron": "(?:ps5|playstation\\s*5)(?!\\s*(?:pro|portal|digital))",
+  "categoria": "electronica",
+  "usado_min": 320,
+  "usado_max": 560,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-muy-bueno-consola-sony-ps5-825-gb-4k-hdr-blanco-1589626.html",
+    "precio_visto": "386,25 € Muy bueno (antes 515 €)"
+   },
+   {
+    "url": "https://www.mediamarkt.es/es/product/_reacondicionado-consola-sony-ps5-825-gb-4k-hdr-blanco-1498380.html",
+    "precio_visto": "499 € reacondicionado"
+   },
+   {
+    "url": "https://www.mediamarkt.es/es/product/_reacondicionado-seminuevo-excelente-consola-sony-playstation-5-standard-825-gb-4k-1-mando-chasis-c-1587372.html",
+    "precio_visto": "557 € Excelente (antes 619 €)"
+   }
+  ],
+  "nota": "Cash Converters: la categoría de consolas solo devolvió un PS5 Portal a 180,95 €. Los precios de PS5 estándar de Cash Converters (404,95-502,95 €) solo los vi en resúmenes de búsqueda, así que no los usé.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Nintendo Switch OLED",
+  "patron": "switch.{0,10}oled",
+  "categoria": "electronica",
+  "usado_min": 140,
+  "usado_max": 250,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-switch/consola/",
+    "precio_visto": "switch oled desde 176,95 €; switch oled edición limitada Splatoon 3 244,05 €"
+   }
+  ],
+  "nota": "Cash Converters, con 3 años de garantía. La ficha de Pokémon Scarlet/Violet no mostraba precio en el texto que leí.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "DJI Mini 4 Pro",
+  "patron": "dji\\s*mini\\s*4\\s*pro",
+  "categoria": "electronica",
+  "usado_min": 460,
+  "usado_max": 555,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.mpb.com/en-eu/product/dji-mini-4-pro",
+    "precio_visto": "Con mando RC-N2: Like new 529 €, Excellent 514 €"
+   },
+   {
+    "url": "https://www.mpb.com/en-eu/product/dji-mini-4-pro/like-new",
+    "precio_visto": "529 € Like new, 3 cargas de batería"
+   }
+  ],
+  "nota": "MPB tienda UE (en-eu), con mando RC-N2.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Cartier Tank Solo",
+  "patron": "cartier.{0,20}tank\\s*solo|tank\\s*solo",
+  "categoria": "relojes",
+  "usado_min": 2800,
+  "usado_max": 3900,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.collectorsquare.com/es/relojes/cartier/tank/tank-solo/",
+    "precio_visto": "Acero pequeño/mediano a la venta: 3.080 € (ref. 2716), 3.280 €, 3.550 € (ref. 3170, varias), 3.650 € y 3.750 € (ref. 3169)"
+   }
+  ],
+  "nota": "Solo acero, tamaños S y M. Quedan fuera los de oro y acero (6.880 €) y el XL (6.550 €). Collector Square, precios de venta.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Breitling Superocean",
+  "patron": "breitling.{0,20}super\\s*ocean",
+  "categoria": "relojes",
+  "usado_min": 2300,
+  "usado_max": 5500,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://wristler.eu/es/relojes/186016-breitling-superocean",
+    "precio_visto": "A17040 41 mm 2.350 €"
+   },
+   {
+    "url": "https://wristler.eu/es/relojes/195966-breitling-superocean",
+    "precio_visto": "Automatic 36 A17377211O1S1 3.663 € (bajo pedido)"
+   },
+   {
+    "url": "https://wristler.eu/es/relojes/193739-breitling-superocean",
+    "precio_visto": "46 mm acero/oro rosa 2020 4.899 €"
+   },
+   {
+    "url": "https://wristler.eu/es/relojes/208138-breitling-superocean",
+    "precio_visto": "44 mm A173762A1B1S1 5.457 €"
+   }
+  ],
+  "nota": "Horquilla muy ancha según referencia y tamaño. Los A17360, A17320 y similares de acero rondarán la parte baja. Collector Square solo mostró piezas vendidas, sin precio.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Tesla Model Y (2022-2024)",
+  "patron": "tesla.{0,15}model\\s*y|\\bmodel\\s*y\\b",
+  "categoria": "tesla",
+  "usado_min": 30500,
+  "usado_max": 38500,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.motor.es/segunda-mano/tesla/model-y/",
+    "precio_visto": "2023 RWD 32.900 y 33.900 €; 2023 Standard Range 33.599 €; 2022 Gran Autonomía 33.690 €; 2024 Standard Range 33.999 € y 36.699 €; 2023 Performance 41.500 €"
+   }
+  ],
+  "nota": "Horquilla sin Performance, que va a 41.500 €. Ignoré el 2025 (39.490 €).",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
+ },
+ {
+  "modelo": "Tesla Model S (2016-2019)",
+  "patron": "tesla.{0,15}model\\s*s\\b",
+  "categoria": "tesla",
+  "usado_min": 19000,
+  "usado_max": 35000,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.coches.com/coches-segunda-mano/tesla-model-s.htm",
+    "precio_visto": "2017 75 21.490 €; 2019 Gran Autonomía 28.490 €; 2018 75D 29.950 €; 2016 32.490 €; 2019 75D 44.500 € (37.500 km)"
+   },
+   {
+    "url": "https://www.flexicar.es/tesla/model-s/segunda-mano/",
+    "precio_visto": "2017 75 18.990 €; 2017 75D 21.990 €; 2019 Gran Autonomía 25.490 €"
+   }
+  ],
+  "nota": "Sin Plaid. El 2019 de 44.500 € (37.500 km) es el techo, y la horquilla lo deja fuera adrede.",
+  "verificado": true,
+  "verificacion": "precio comprobado en la fuente por un segundo agente (10-dic-2026)"
  }
 ]
