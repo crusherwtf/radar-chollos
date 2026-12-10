@@ -150,6 +150,8 @@ def main():
     estado = {} if prueba else cargar()
     bot = Bot("" if prueba else None)
     if not prueba:
+        yo = (bot._post("getMe", {}) or {}).get("result") or {}
+        print(f"[telegram] bot: @{yo.get('username', '¿token no válido?')}")
         bot.procesar_mensajes(estado, f"Subastas vigiladas ahora: {len(estado.get('vistas', {}))}.")
 
     def enviar(t):
