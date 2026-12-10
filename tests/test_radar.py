@@ -187,7 +187,7 @@ class Escrapalia(unittest.TestCase):
     def test_agrupa_por_evento_y_no_repite(self):
         from radar import escrapalia as E
         estado, enviados = {}, []
-        n = E.revisar(estado, enviados.append, lotes=self.lotes(), ahora=self.AHORA)
+        n = E.revisar(estado, enviados.append, lotes=self.lotes(), ahora=self.AHORA, pausa=0, detalle_fn=lambda x: {})
         self.assertEqual(n, 14)                       # 13 Samsung + 1 Omega
         resumen = [t for t in enviados if "lotes buenos" in t]
         self.assertEqual(len(resumen), 2)             # 2 eventos (A36 y A56): un mensaje por evento, no 13
@@ -195,10 +195,46 @@ class Escrapalia(unittest.TestCase):
         self.assertTrue(any("Omega" in t for t in enviados))
         self.assertLessEqual(len(enviados), 3)
         enviados.clear()
-        self.assertEqual(E.revisar(estado, enviados.append, lotes=self.lotes(), ahora=self.AHORA), 0)
+        self.assertEqual(E.revisar(estado, enviados.append, lotes=self.lotes(), ahora=self.AHORA, pausa=0, detalle_fn=lambda x: {}), 0)
         self.assertEqual(enviados, [])
 
     def test_url_lote(self):
         from radar import escrapalia as E
         x = {"categoryHash": "moviles-y-tablet-1", "hash": "telefono-2"}
         self.assertEqual(E.url_lote(x), "https://www.escrapalia.com/es/lote/moviles-y-tablet-1/telefono-2")
+
+
+class Valor(unittest.TestCase):
+    def test_estado(self):
+        from radar import valor as V
+        self.assertTrue(V.estado_texto("RELOJ ... ESTADO NUEVO A ESTRENAR").startswith("✨"))
+        self.assertTrue(V.estado_texto("MAQUINARIA DE CUARZO EN ESTADO PARADO. ESTADO USADO").startswith("⚠️"))
+        self.assertTrue(V.estado_texto("Portátil que no funciona").startswith("❌"))
+        self.assertIsNone(V.estado_texto("Collar de perlas"))
+
+    def test_coste(self):
+        from radar import valor as V
+        self.assertAlmostEqual(V.coste(100, 12.39, 21), 135.99, places=2)
+
+    def test_detalle_escrapalia(self):
+        from radar import escrapalia as E
+        with open(os.path.join(D, "escrapalia_detalle_a56.json"), encoding="utf-8") as f:
+            d = E.parse_detalle(json.load(f))
+        self.assertTrue(d["estado"].startswith("✨"))          # «embalaje original con precintos, sin estrenar»
+        self.assertEqual((d["iva"], d["transporte"]), (21.0, "No incluido"))
+        with open(os.path.join(D, "escrapalia_detalle_omega.json"), encoding="utf-8") as f:
+            d = E.parse_detalle(json.load(f))
+        self.assertEqual((d["estado"], d["apariencia"], d["prima"]), ("♻️ Usado", "3 estrellas", 12.39))
+        self.assertIn("Sin envío", E.linea_entrega({}, d))
+
+    def test_reventa_con_tabla(self):
+        from radar import valor as V
+        V._cache = [{"modelo": "Galaxy A56", "patron": "galaxy a56", "usado_min": 250, "usado_max": 300,
+                     "nuevo_precintado": 320, "unidad": "€", "verificado": True}]
+        V._cache[0]["_rx"] = __import__("re").compile("galaxy a56", 2)
+        try:
+            self.assertEqual(V.reventa("Teléfono Samsung Galaxy A56 5G", 3, "✨ Nuevo")[:2], (960, 960))
+            self.assertIn("margen", V.linea_reventa("Galaxy A56", 1, None, 100))
+            self.assertEqual(V.linea_reventa("iPhone 15", 1, None, 100), "")
+        finally:
+            V._cache = None

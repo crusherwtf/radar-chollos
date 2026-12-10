@@ -60,6 +60,32 @@ class Bot:
                 self.enviar(chat, "🟢 Funcionando. " + resumen_estado)
         return subs
 
+    def poner_foto(self, ruta):
+        """Pone la foto de perfil del bot (setMyProfilePhoto, multipart). True si Telegram la acepta."""
+        if not self.token or not os.path.exists(ruta):
+            return False
+        limite = "----radarchollos"
+        with open(ruta, "rb") as f:
+            img = f.read()
+        partes = [
+            f"--{limite}\r\nContent-Disposition: form-data; name=\"photo\"\r\n\r\n"
+            f'{{"type":"static","photo":"attach://foto"}}\r\n'.encode(),
+            f"--{limite}\r\nContent-Disposition: form-data; name=\"foto\"; filename=\"foto.png\"\r\n"
+            f"Content-Type: image/png\r\n\r\n".encode() + img + b"\r\n",
+            f"--{limite}--\r\n".encode(),
+        ]
+        req = urllib.request.Request(f"{self.api}/setMyProfilePhoto", data=b"".join(partes),
+                                     headers={"Content-Type": f"multipart/form-data; boundary={limite}"})
+        try:
+            r = json.load(urllib.request.urlopen(req, timeout=60))
+            print("[telegram] foto de perfil:", r.get("ok"))
+            return bool(r.get("ok"))
+        except urllib.error.HTTPError as e:
+            print("[telegram] foto de perfil: error", e.code, e.read()[:200])
+        except Exception as e:  # noqa: BLE001
+            print("[telegram] foto de perfil: error", e)
+        return False
+
     def enviar(self, chat, texto):
         return self._post("sendMessage", {"chat_id": chat, "text": texto, "parse_mode": "HTML",
                                           "disable_web_page_preview": True})

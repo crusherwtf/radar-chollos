@@ -15,6 +15,7 @@ import urllib.parse
 from . import boe
 from . import escrapalia
 from . import filtros as F
+from . import valor as V
 from .telegram import Bot
 
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -66,8 +67,14 @@ def texto_aviso(id_sub, gen, b, ev, item):
          + (f" ({ev['ratio']:.0%})" if ev["ratio"] is not None else "")),
         f"🔐 Depósito para pujar: {euros(boe.eur(b.get('Importe del depósito') or gen.get('Importe del depósito')))}",
     ]
+    est = V.estado_texto(desc)
+    if est:
+        lin.append(f"🏷️ {est}")
+    rv = V.linea_reventa(desc, 1, est, ev["puja"] or 0) if ev["puja"] is not None else ""
+    if rv:
+        lin.append(rv)
     if lugar:
-        lin.append(f"📍 {H.escape(lugar)}")
+        lin.append(f"📍 {H.escape(lugar)} · 🚚 Sin envío: se recoge donde esté depositado")
     if fin:
         lin.append(f"⏳ {'Abre pronto · ' if item['estado'] == 'PU' else ''}Cierra el {fin:%d/%m/%Y a las %H:%M}")
     if ev["categoria"] == "apple":
@@ -75,7 +82,8 @@ def texto_aviso(id_sub, gen, b, ev, item):
     busq = urllib.parse.quote(ev.get("termino") or " ".join(desc.split()[:4]))
     lin.append(f'🔗 <a href="{boe.url_subasta(id_sub, b.get("_lote"))}">Ver en el BOE</a> · '
                f'<a href="https://es.wallapop.com/app/search?keywords={busq}">Comparar en Wallapop</a>')
-    lin.append("ℹ️ Puja con tu Cl@ve en subastas.boe.es. Sin comisión de plataforma; la puja actual solo se ve dentro.")
+    lin.append("ℹ️ Puja con tu Cl@ve en subastas.boe.es. Sin comisión de plataforma (puede haber ITP/IVA); "
+               "la puja actual solo se ve dentro.")
     return "\n".join(lin)
 
 
@@ -153,6 +161,9 @@ def main():
     if not prueba:
         yo = (bot._post("getMe", {}) or {}).get("result") or {}
         print(f"[telegram] bot: @{yo.get('username', '¿token no válido?')}")
+        foto = os.path.join(RAIZ, "assets", "avatar.png")
+        if yo and estado.get("foto") != os.path.getsize(foto) and bot.poner_foto(foto):
+            estado["foto"] = os.path.getsize(foto)   # solo se vuelve a subir si cambia la imagen
         bot.procesar_mensajes(estado, f"Subastas vigiladas ahora: {len(estado.get('vistas', {}))}.")
 
     def enviar(t):
