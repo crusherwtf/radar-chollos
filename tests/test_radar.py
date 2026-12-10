@@ -1,0 +1,163 @@
+"""Pruebas con páginas reales del BOE guardadas en tests/datos (10-dic-2026). Sin red.
+Ejecutar: python3 -m unittest discover -s tests"""
+import datetime as dt
+import json
+import os
+import unittest
+from unittest import mock
+
+from radar import boe, filtros as F, main as M
+from radar.telegram import Bot
+
+D = os.path.join(os.path.dirname(__file__), "datos")
+
+
+def leer(n):
+    with open(os.path.join(D, n), encoding="utf-8", errors="replace") as f:
+        return f.read()
+
+
+class Listado(unittest.TestCase):
+    def test_vehiculos(self):
+        items = boe.parse_listado(leer("listado_vehiculos.html"), "V", "EJ")
+        self.assertEqual(len(items), 70)
+        self.assertTrue(all(boe.ID_SUB.fullmatch(i["id"]) for i in items))
+        lotes = [i for i in items if i["id"] == "SUB-JC-2026-262873"][0]
+        self.assertEqual(lotes["lotes"], 3)
+        self.assertEqual(lotes["fin"], "10/12/2026")
+
+    def test_muebles(self):
+        items = boe.parse_listado(leer("listado_muebles.html"), "M", "EJ")
+        self.assertEqual(len(items), 17)
+        self.assertTrue(any("CARTIER" in i["texto"] for i in items))
+
+
+class Ficha(unittest.TestCase):
+    def test_cartier(self):
+        gen = boe.tabla(leer("detalle_cartier_ver1.html"))
+        b = boe.parse_bien(leer("detalle_cartier_ver3.html"))
+        self.assertEqual(F.puja_minima(gen, b), 400.0)
+        self.assertEqual(F.valor(gen, b), 4000.0)
+        self.assertIn("Bien mueble", b["_clase"])
+        ev = F.evaluar(gen, b, "M")
+        self.assertEqual(ev["categoria"], "relojes")
+        self.assertTrue(ev["fuerte"])            # 400 / 4.000 = 10 %
+        self.assertEqual(M.fecha_fin(gen).isoformat(), "2026-12-21T18:00:00+01:00")
+
+    def test_lotes(self):
+        h = leer("detalle_lotes_ver3.html")
+        self.assertEqual(boe.claves_lotes(h), ["1", "2", "3"])
+        b = boe.parse_bien(h)
+        self.assertEqual(F.puja_minima({}, b), 100.0)
+        self.assertIsNone(F.evaluar({}, b, "V"))   # plaza de garaje: no interesa
+
+    def test_eur(self):
+        self.assertEqual(boe.eur("1.234.567,89 €"), 1234567.89)
+        self.assertIsNone(boe.eur("No consta"))
+
+
+class Filtros(unittest.TestCase):
+    def test_categorias(self):
+        casos = [
+            ("MacBook Pro 14 M1 Pro", "M", "apple"),
+            ("TURISMO TESLA MODEL 3 1234ABC", "V", "tesla"),
+            ("TURISMO SEAT IBIZA 1234ABC", "V", None),          # coches: solo Tesla
+            ("MOTOCICLETA HONDA CB 600", "V", None),
+            ("Reloj Rolex Submariner acero", "M", "relojes"),
+            ("LINGOTE DE ORO 100 GR", "M", "oro"),
+            ("bienes muebles fruteria", "M", None),
+            ("19,80% DE LAS PARTICIPAC SOC DE LA ENTIDAD", "M", None),
+            ("Lote de piezas de iPhone averiado", "M", None),    # basura
+            ("Taladro Hilti TE 30", "M", "herramientas"),
+            # visto en el BOE real (10-dic-2026): «cierre omega» de unos pendientes no es un reloj Omega
+            ("Juego de Pendientes. Cierre omega con oro de 18 kilates y zafiros.", "M", "oro"),
+            ("Reloj Omega Seamaster", "M", "relojes"),
+        ]
+        for texto, tipo, esperado in casos:
+            c = F.categoria(texto, tipo)
+            self.assertEqual(c[0] if c else None, esperado, texto)
+
+    def test_tope_precio(self):
+        caro = {"Descripción": "iPhone 15 Pro", "Puja mínima": "1.500,00 €", "_clase": ""}
+        self.assertIsNone(F.evaluar({}, caro, "M"))
+        tesla = {"Descripción": "TESLA MODEL Y", "Puja mínima": "18.000,00 €", "Valor Subasta": "30.000,00 €",
+                 "_clase": "Vehículo (Turismo)"}
+        self.assertEqual(F.evaluar({}, tesla, "V")["categoria"], "tesla")   # Tesla: sin tope
+        sin = {"Descripción": "iPad Air", "Puja mínima": "Sin puja mínima", "Valor Subasta": "900,00 €", "_clase": ""}
+        ev = F.evaluar({}, sin, "M")
+        self.assertEqual(ev["puja"], 0.0)
+        self.assertFalse(ev["fuerte"])   # sin puja mínima no es 🔥 automático
+
+    def test_termino_wallapop(self):
+        self.assertEqual(F.termino("18-26 RELOJ MARCA CARTIER MODELO PANTHER. NUM 1234", "relojes"), "cartier panther")
+        self.assertEqual(F.termino("Portátil Apple MacBook Pro M1 2021 S/N C02XX", "apple"), "apple macbook pro")
+        # casos reales del BOE (10-dic-2026)
+        self.assertEqual(F.termino("5-26 RELOJ MARCA CARTIER CON PARTE SUPERIOR EN ORO DE 18 KT. PARTE INFERIOR EN "
+                                   "ACERO. MODELO TANK SOLO XL, NÚMERO DE SERIE 726456SX.", "relojes"), "cartier tank solo")
+        self.assertEqual(F.termino("Sortija de oro de 18 kilates con perla. Rf 9/13001", "oro"), "sortija oro 18k")
+        self.assertEqual(F.categoria("11-26 RELOJ MARCA BVULGARI EN ORO DE 18 KT", "M")[0], "relojes")
+
+    def test_merece_ficha(self):
+        self.assertTrue(F.merece_ficha({"tipo": "M", "lotes": 1, "texto": "fruteria"}))
+        self.assertFalse(F.merece_ficha({"tipo": "V", "lotes": 1, "texto": "RENAULT KANGOO"}))
+        self.assertTrue(F.merece_ficha({"tipo": "V", "lotes": 1, "texto": "TESLA MODEL S"}))
+        self.assertTrue(F.merece_ficha({"tipo": "V", "lotes": 4, "texto": "RENAULT"}))
+
+
+class Flujo(unittest.TestCase):
+    """revisar() de punta a punta con el BOE simulado: avisa una vez por lote y no repite."""
+
+    def _boe_falso(self):
+        gen = boe.tabla(leer("detalle_cartier_ver1.html"))
+        b = boe.parse_bien(leer("detalle_cartier_ver3.html"))
+        b["_lote"], b["_lote_n"] = None, 1
+        muebles = boe.parse_listado(leer("listado_muebles.html"), "M", "EJ")
+        listado = lambda tipo, est: muebles if (tipo, est) == ("M", "EJ") else []  # noqa: E731
+        detalle = lambda sid, pausa: (gen, [b]) if "2207" in sid else ({}, [{"_clase": "", "_lote": None}])  # noqa: E731
+        return mock.patch.multiple(boe, listado=listado, detalle=detalle)
+
+    def test_avisa_una_vez(self):
+        estado, enviados = {}, []
+        with self._boe_falso():
+            M.revisar(estado, enviados.append, pausa=0)
+            M.revisar(estado, enviados.append, pausa=0)
+        self.assertEqual(len(enviados), 1)
+        self.assertIn("CHOLLO FUERTE", enviados[0])
+        self.assertIn("Cartier".upper(), enviados[0].upper())
+        self.assertIn("SUB-AT-2026-26R0886002207#0", estado["activos"])
+        json.dumps(estado)   # el estado se puede guardar
+
+    def test_recordatorio_y_limpieza(self):
+        estado = {"vistas": {"SUB-AT-2026-1": {"fin": "2026-12-21T18:00:00+01:00", "avisados": ["0"]},
+                             "SUB-AT-2026-2": {"fin": "2026-12-01T18:00:00+01:00", "avisados": []}},
+                  "activos": {"SUB-AT-2026-2#0": {"texto": "x", "fin": "2026-12-01T18:00:00+01:00"}}}
+        enviados = []
+        ahora = dt.datetime(2026, 12, 21, 9, tzinfo=dt.timezone.utc)
+        M.recordatorios(estado, enviados.append, ahora)
+        M.recordatorios(estado, enviados.append, ahora)
+        self.assertEqual(len(enviados), 1)
+        self.assertIn("24 h", enviados[0])
+        self.assertNotIn("SUB-AT-2026-2", estado["vistas"])
+        self.assertEqual(estado["activos"], {})
+
+
+class Telegram(unittest.TestCase):
+    def test_start_manda_lo_abierto(self):
+        bot = Bot("x")
+        enviados = []
+        updates = {"result": [{"update_id": 5, "message": {"chat": {"id": 42}, "text": "/start"}}]}
+
+        def post(metodo, datos):
+            if metodo == "getUpdates":
+                return updates
+            enviados.append(datos["text"])
+        bot._post = post
+        estado = {"activos": {"a#0": {"texto": "aviso viejo", "fin": ""}}}
+        bot.procesar_mensajes(estado)
+        self.assertEqual(estado["subs"], [42])
+        self.assertEqual(estado["offset"], 6)
+        self.assertEqual(enviados[1], "aviso viejo")
+
+
+if __name__ == "__main__":
+    unittest.main()

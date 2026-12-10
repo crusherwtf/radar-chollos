@@ -1,0 +1,6 @@
+#!/bin/sh
+# Barrera: no se hace commit si el código no compila o fallan las pruebas.
+set -e
+python3 -m compileall -q radar tests >/dev/null
+python3 -m unittest discover -s tests -q
+python3 -c "import json; json.load(open('docs/mapa-funciones.json'))"

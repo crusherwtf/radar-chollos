@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title>Portal de Subastas Electr&#xF3;nicas</title>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="Keywords" content="Subastas">
+    <meta name="Description" content="Portal de Subastas de la Agencia Estatal Bolet&#xED;n Oficial del Estado">
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/subastas_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/subastas_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+    <link rel="stylesheet" href="/estilos/portalSubastas.css" title="comun" type="text/css"/>
+    <link rel="stylesheet" href="/estilos/buscar.css" title="comun" type="text/css"/>
+  </head>
+  <body>
+    <!-- Cabecera -->
+    <div id="cabecera">
+      <!-- Accesibilidad -->
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenido">Ir a contenido</a></li>
+      </ul>
+      <!-- Comienza la franja blanca con logos y enlaces a la derecha -->
+      <div id="logoInicio">
+        <span class="pc tablet" id="logoPresidenciaMovil">
+          <a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia">
+            <img src="/imagenes/logoMPRmovil.png" alt="Ministerio de la Presidencia">
+          </a>
+        </span>
+        <span id="logoPresidencia">
+          <a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia">
+            <img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia">
+          </a>
+        </span>
+        <span class="movil">
+          <a href="/" title="Ir a la p&#xE1;gina de inicio">
+            <img alt="Portal de Subastas" src="/imagenes/portal_subastas_270.png" srcset="/imagenes/portal_subastas_270.svg" />
+          </a>
+        </span>
+      </div><!-- Fin de logoInicio -->
+      <h1>
+        <a href="/" title="Ir a la p&#xE1;gina de inicio">
+          Portal de Subastas
+        </a>
+      </h1>
+      <p class="fuera">Portal de Subastas de la Agencia Estatal Bolet&#xED;n Oficial del Estado</p>
+      <span id="logoBOE">
+        <a href="https://www.boe.es" title="Ir a la p&#xE1;gina de la Agencia Estatal Bolet&#xED;n Oficial del Estado">
+          <img src="/imagenes/logo_boe.png"  alt="Agencia Estatal Bolet&#xED;n Oficial del Estado">
+        </a>
+      </span>
+    </div> <!-- #cabecera -->
+    <!-- Cuerpo -->
+    <div id="cuerpo">
+      <div id="top" class="banda-menu">
+        <div id="menu_principal" class="menu-wrapper">
+          <ul>
+            <li class="inicio pc tablet">
+              <a href="https://subastas.boe.es/index.php"><span>Inicio</span></a>
+            </li>
+            <li class="buscar">
+              <a href="https://subastas.boe.es/subastas_ava.php">
+                <span class="pc tablet">Buscar</span>
+                <span class="movil"><img alt="Buscar" src="/imagenes/logoBuscar_blanco.png" srcset="/imagenes/logoBuscar_blanco.svg"></span>
+              </a>
+            </li>
+            <li class="ayuda">
+              <a href="https://subastas.boe.es/ayuda.php">
+                <span class="pc tablet">Ayuda</span>
+                <span class="movil"><img alt="Ayuda" src="/imagenes/ayuda.png" srcset="/imagenes/ayuda.svg"></span>
+              </a>
+            </li>
+            <li  class="botonAcceso ico_acceso">
+              <a href="https://subastas.boe.es/acceso.php">
+                <span class="tablet pc">
+                  Iniciar sesi&#xF3;n<span class="luz">Pulse para acceder o registrarse como usuario en el Portal de Subastas</span>
+                </span>
+                <span class="movil"><img alt="Iniciar sesi&#xF3;n" src="/imagenes/logoAcceso.png" srcset="/imagenes/logoAcceso.svg"></span>
+              </a>
+            </li> 
+          </ul>
+        </div><!-- #menu_principal -->
+      </div><!-- .banda-menu -->
+      <p class="disclaimer">
+        <span id="fechaOficial">%73226000, %10 104 %de la noche 104 %2026</span>
+        <span id="horaOficial">%20:%12:%0</span>
+        <span id="usoHorario" title="Hora Central Europea / Central European Time">CET</span>
+      </p>
+      <script>
+         var hoy = new Date(2026,12-1,10,20,20,26); 
+         function reloj(){
+            var hora = hoy.getHours(); 
+            var minutos = hoy.getMinutes(); 
+            var segundos = hoy.getSeconds(); 
+            if (hora<=9) hora = "0" + hora; 
+            if (minutos<=9) minutos = "0" + minutos; 
+            if (segundos<=9) segundos = "0" + segundos; 
+            var horaFinal = hora + ":" + minutos + ":" + segundos; 
+            var dia = new Array('Domingo','Lunes','Martes','Mi&#xe9;rcoles','Jueves','Viernes','S&#xe1;bado'); 
+            var mes = new Array('Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'); 
+            var anio = hoy.getFullYear(); 
+            var fecha = dia[hoy.getDay()] + ', ' + hoy.getDate() + ' de '  + mes[hoy.getMonth()] + ' de ' + anio ; 
+
+            document.getElementById('fechaOficial').innerHTML = fecha;
+            document.getElementById('horaOficial').innerHTML = horaFinal;
+
+            hoy.setSeconds(hoy.getSeconds() +1);
+            setTimeout('reloj()',1000);
+         } 
+         reloj();
+      </script>
+      <div id="contenedor">
+        <div id="contenido">
+          <h2>Subastas. Búsqueda avanzada</h2>
+          <div>
+            <ul class="navlist">
+              <li class="label"><a href="./subastas_ava.php?accion=&amp;id_busqueda=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0," >B&#xFA;squeda</a></li>
+              <li class="label"><a href="./subastas_ava.php?accion=Mas&amp;id_busqueda=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0," class="current">Resultados</a></li>
+              <li class="label"><a href="./subastas_ava.php?accion=Fav&amp;id_busqueda=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0," class="guardar">Guardar<span class="pc tablet"> b&#xFA;squeda</span><img src="/imagenes/logoMiBOE_azul.png" srcset="/imagenes/logoMiBOE_azul.svg" alt="Sesi&#xF3;n activa"/></a></li>
+            </ul>
+          </div>
+          <div class="paginar">
+            <p>Resultados 1 a 70 de 70</p>
+          </div>
+          <div class="paginar2">
+            <ul/>
+          </div>
+          <div class="listadoResult">
+            <ul>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JC-2026-262873 (3 lotes)</h3>
+                <h4>Sección Civil TI Logroño. Plz.n 6 - LOGROÑO </h4>
+                <p>Expediente: 0913/20</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 10/12/2026 a las 21:02:51]</p>
+                <p>Subasta con varios lotes. Lote 1: 1/70 AVA PARTE INDIVISA DE USO DE PLAZA DE GARAJE Nº 32 DE LOCAL EN PLANTA SOTANO SITO EN CALLE JORGE VIGON Nº 50-52-54-56-58 (HOY AVDA. SOLIDARIDAD) DE LOGROÑO.   Lote 2: VIVIENDA UNIFAMILIAR SITA EN VADILLOS-SAN ROMAN DE CAMEROS- LA RIOJA- CALLE REAL Nº 19 CON REFERENCIA CATASTRAL 5518707WM4751N0001IK. Lote 3: Vehículo Nissan Patrol GR, matrícula S-2553-AN. Fecha de
+          matriculación 17 de septiembre de 1999. Cilindrada 2.826. Diesel. Potencia fiscal
+          (CVF): 19,27. Bastidor JN1KDSY61U0311300 </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JC-2026-262873&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JC-2026-262873"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JC-2026-262873&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JC-2026-262873">Más... (Referencia SUB-JC-2026-262873)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-25R0886002151</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>CAMION CAJA 3380FFP  MITSUBISHI  FB83BE4W </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-25R0886002151&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-25R0886002151"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-25R0886002151&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-25R0886002151">Más... (Referencia SUB-AT-2026-25R0886002151)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002079</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>VEHICULO MIXTO ADAPTABLE 8088GSG  RENAULT  KANGOO 1.5 </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002079&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002079"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002079&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002079">Más... (Referencia SUB-AT-2026-26R0886002079)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002082</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>MOTOCICLETA SIN SIDECAR 6266DLW  HONDA  CB 600 </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002082&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002082"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002082&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002082">Más... (Referencia SUB-AT-2026-26R0886002082)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002166</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>FURGONETA 4280KNC  RENAULT  KANGOO </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002166&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002166"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002166&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002166">Más... (Referencia SUB-AT-2026-26R0886002166)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002167</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>FURGONETA 1740KVM  VOLKSWAGEN  CRAFTER </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002167&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002167"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002167&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002167">Más... (Referencia SUB-AT-2026-26R0886002167)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002168</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 0892JBF  SEAT  ALTEA XL </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002168&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002168"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002168&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002168">Más... (Referencia SUB-AT-2026-26R0886002168)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002169</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 5979HLL  CITROEN  C3 HDI70 COLLECTION </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002169&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002169"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002169&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002169">Más... (Referencia SUB-AT-2026-26R0886002169)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002170</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>VEHICULO MIXTO ADAPTABLE 4088CVY  OPEL  VIVARO </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002170&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002170"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002170&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002170">Más... (Referencia SUB-AT-2026-26R0886002170)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002171</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>FURGONETA 5621HBN  PEUGEOT  PART FG L1 1.6HD </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002171&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002171"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002171&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002171">Más... (Referencia SUB-AT-2026-26R0886002171)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002172</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 1499KWW  PEUGEOT  PEUGEOT PARTNER </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002172&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002172"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002172&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002172">Más... (Referencia SUB-AT-2026-26R0886002172)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002173</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 6658KTH  FORD  FIESTA </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002173&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002173"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002173&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002173">Más... (Referencia SUB-AT-2026-26R0886002173)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002175</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>MOTOCICLETA SIN SIDECAR 2674LBR  PIAGGIO  BEVERLY </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002175&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002175"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002175&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002175">Más... (Referencia SUB-AT-2026-26R0886002175)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002176</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>FURGONETA 7628KFT  DACIA  DOKKER </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002176&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002176"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002176&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002176">Más... (Referencia SUB-AT-2026-26R0886002176)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002178</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>FURGONETA 4765LCN  OPEL  MOVANO </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002178&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002178"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002178&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002178">Más... (Referencia SUB-AT-2026-26R0886002178)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002179</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 2633HVL  SEAT  ALTEA XL </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002179&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002179"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002179&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002179">Más... (Referencia SUB-AT-2026-26R0886002179)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002181</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>MOTOCICLETA SIN SIDECAR 0252HNZ  B.M.W.  R 1200 RT </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002181&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002181"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002181&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002181">Más... (Referencia SUB-AT-2026-26R0886002181)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002182</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 8963MYL  PEUGEOT  PEUGEOT PARTNER </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002182&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002182"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002182&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002182">Más... (Referencia SUB-AT-2026-26R0886002182)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002188</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 7717GXN  SEAT  EXEO ST </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002188&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002188"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002188&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002188">Más... (Referencia SUB-AT-2026-26R0886002188)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002190</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>CAMION PARA CANTERA 7774GLG  NISSAN  NISSAN CABSTAR </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002190&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002190"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002190&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002190">Más... (Referencia SUB-AT-2026-26R0886002190)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002191</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 4488FHD  HYUNDAI  SANTA FE </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002191&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002191"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002191&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002191">Más... (Referencia SUB-AT-2026-26R0886002191)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002195</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>FURGONETA 1948DLF  VOLKSWAGEN  CADDY 2.0 </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002195&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002195"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002195&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002195">Más... (Referencia SUB-AT-2026-26R0886002195)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002196</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 2744JLT  AUDI  A5 SPORTBACK </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002196&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002196"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002196&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002196">Más... (Referencia SUB-AT-2026-26R0886002196)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002197</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>FURGONETA 3168KJX  PEUGEOT  PARTNER FURG N CONFORT </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002197&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002197"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002197&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002197">Más... (Referencia SUB-AT-2026-26R0886002197)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002200</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>MOTOCICLETA SIN SIDECAR 5594MLG  HONDA  ADV750 </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002200&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002200"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002200&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002200">Más... (Referencia SUB-AT-2026-26R0886002200)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002201</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 9636KZB  PEUGEOT  NUEVO RIFTER ACTIVE BL </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002201&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002201"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002201&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002201">Más... (Referencia SUB-AT-2026-26R0886002201)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002202</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>CAMION FURGON 1697FWX  NISSAN  INTERSTAR </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002202&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002202"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002202&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002202">Más... (Referencia SUB-AT-2026-26R0886002202)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R3086002024</h3>
+                <h4>U.R. SUBASTAS MURCIA - MURCIA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 2058FFD  MERCEDES-BENZ  E 320 CDI </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R3086002024&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R3086002024"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R3086002024&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R3086002024">Más... (Referencia SUB-AT-2026-26R3086002024)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4186002041</h3>
+                <h4>U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 0789FWW  MAZDA  MAZDA CXQ7 </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002041&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4186002041"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002041&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4186002041">Más... (Referencia SUB-AT-2026-26R4186002041)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4186002054</h3>
+                <h4>U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 2075JSS   BENTLEY CONTINENTAL GT </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002054&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4186002054"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002054&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4186002054">Más... (Referencia SUB-AT-2026-26R4186002054)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4186002055</h3>
+                <h4>U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 2234LBP  FIAT  FIAT 500X </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002055&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4186002055"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002055&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4186002055">Más... (Referencia SUB-AT-2026-26R4186002055)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4186002060</h3>
+                <h4>U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 5289LYK  KIA  SPORTAGE </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002060&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4186002060"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002060&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4186002060">Más... (Referencia SUB-AT-2026-26R4186002060)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4186002074</h3>
+                <h4>U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TODO TERRENO 6970JLX  BMW  X5 XDRIVE25D </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002074&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4186002074"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002074&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4186002074">Más... (Referencia SUB-AT-2026-26R4186002074)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4186002075</h3>
+                <h4>U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 1356MND  BMW  SERIE 5 </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002075&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4186002075"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002075&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4186002075">Más... (Referencia SUB-AT-2026-26R4186002075)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4186002076</h3>
+                <h4>U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 0126FXX  MITSUBISHI  OUTLANDER </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002076&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4186002076"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002076&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4186002076">Más... (Referencia SUB-AT-2026-26R4186002076)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4186002077</h3>
+                <h4>U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 4389NHM  OMODA  OMODA5 </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002077&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4186002077"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002077&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4186002077">Más... (Referencia SUB-AT-2026-26R4186002077)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4186002079</h3>
+                <h4>U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 9953FYS  CITROEN  C4 PICASSO </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002079&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4186002079"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002079&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4186002079">Más... (Referencia SUB-AT-2026-26R4186002079)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4186002082</h3>
+                <h4>U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>FURGONETA 5670KFT  IVECO  35S16 </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002082&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4186002082"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002082&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4186002082">Más... (Referencia SUB-AT-2026-26R4186002082)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4186002085</h3>
+                <h4>U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 0779HKW  NISSAN  JUKE </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002085&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4186002085"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002085&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4186002085">Más... (Referencia SUB-AT-2026-26R4186002085)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4186002086</h3>
+                <h4>U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>MOTOCICLETA SIN SIDECAR 4003MPR  YAMAHA  GPD125-A </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002086&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4186002086"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002086&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4186002086">Más... (Referencia SUB-AT-2026-26R4186002086)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4186002088</h3>
+                <h4>U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 1763MNM  MERCEDES-BENZ  V 220 D </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002088&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4186002088"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002088&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4186002088">Más... (Referencia SUB-AT-2026-26R4186002088)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JA-2026-269217</h3>
+                <h4>Sección Social TI de Santiago de Compostela. Plz.n 2 - SANTIAGO DE COMPOSTELA </h4>
+                <p>Expediente: 0082/25</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>Vehículo matrícula 1214LNL, Marca CITROEN, Modelo JUMPER BLUEHDI 140 S&amp;S, Color Blanco, Tipo Furgoneta, nº de bastidor VF7YBBNFB12R96742 </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JA-2026-269217&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JA-2026-269217"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JA-2026-269217&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JA-2026-269217">Más... (Referencia SUB-JA-2026-269217)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JV-2026-268854</h3>
+                <h4>ORGA- Oficina de Recuperación y Gestión de Activos - MADRID </h4>
+                <p>Expediente: 0199/24</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>SUBASTA VEHÍCULO AUDI A3 </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JV-2026-268854&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JV-2026-268854"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JV-2026-268854&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JV-2026-268854">Más... (Referencia SUB-JV-2026-268854)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JV-2026-268855</h3>
+                <h4>ORGA- Oficina de Recuperación y Gestión de Activos - MADRID </h4>
+                <p>Expediente: 0344/25</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>SUBASTA VEHÍCULO MAZDA 6 </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JV-2026-268855&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JV-2026-268855"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JV-2026-268855&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JV-2026-268855">Más... (Referencia SUB-JV-2026-268855)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JV-2026-269192</h3>
+                <h4>ORGA- Oficina de Recuperación y Gestión de Activos - MADRID </h4>
+                <p>Expediente: 0442/24</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>- Identificación: Turismo FORD FOCUS
+          - Matrícula: 3677JCW
+          - Fecha de matriculación: 26-02-2015
+          - Contraseña de homologación: e13*2007/46*1138*14
+          - Bastidor: WF05XXGCC5FC08618
+          - Kilómetros: 56.836 km, según la última ITV realizada el día 20-02-2019
+          - Carburante: Diésel
+          - Color: Azul oscuro
+          - Cilindrada: 1.997 c.c.
+          - Potencia: 150 CV -110 kW- 13.3 cvf
+          - Tapicería: Tapicería de tejido en color negro
+          - Documentación y llaves: No hay llave, ni documentación.
+          - ITV: La última inspección técnica realizada fue el 20-02-2019 y caducó el 26-02-2021
+          - Otros: Tracción delantera. Cambio Automático. Acabados Sport.                                                                                                   - Bajos: No muestra presencia ni de oxido ni otros daños ni partes descolgadas.
+           </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JV-2026-269192&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JV-2026-269192"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JV-2026-269192&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JV-2026-269192">Más... (Referencia SUB-JV-2026-269192)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-NN-2026-1656077</h3>
+                <h4>Notaría de Francisco Javier Monedero San Martín - Madrid </h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>Ver detalle en contenido subasta </p>
+                <a href="./detalleSubasta.php?idSub=SUB-NN-2026-1656077&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-NN-2026-1656077"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-NN-2026-1656077&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-NN-2026-1656077">Más... (Referencia SUB-NN-2026-1656077)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-NN-2026-1666077</h3>
+                <h4>Notaría de Francisco Javier Monedero San Martín - Madrid </h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>Ver detalle en contenido subasta </p>
+                <a href="./detalleSubasta.php?idSub=SUB-NN-2026-1666077&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-NN-2026-1666077"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-NN-2026-1666077&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-NN-2026-1666077">Más... (Referencia SUB-NN-2026-1666077)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-RC-2026-2873000126008</h3>
+                <h4>Ayuntamiento de Humanes - Humanes de Madrid </h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>VEHICULO PEUGEOT 307 </p>
+                <a href="./detalleSubasta.php?idSub=SUB-RC-2026-2873000126008&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-RC-2026-2873000126008"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-RC-2026-2873000126008&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-RC-2026-2873000126008">Más... (Referencia SUB-RC-2026-2873000126008)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JV-2026-269362 (2 lotes)</h3>
+                <h4>ORGA- Oficina de Recuperación y Gestión de Activos - MADRID </h4>
+                <p>Expediente: 0072/26</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 16/12/2026 a las 18:00:00]</p>
+                <p>Subasta con varios lotes. Lote 1: Motocicleta: Tipo de vehículo Scooter.
+          Marca: HONDA
+          Modelo: PCX WW 125 A
+          Nº de plazas:	2                                                                                     Matrícula: 7911 KVR
+          Nº de bastidor: ZDCJF83A0KF013575
+          Contraseña de homologación: EA*168/2013*00084*00
+          País de matriculación:	España
+          Fecha de matriculació: 27/03/2019
+          Fecha de primera matriculación: 27/03/2019
+          Carburante: DIESEL                                                                    Cilindrada: 125 cc
+          Potencia: 1224 cv (90.kw)
+          Tipo de combustible: Gasolina
+          Tipo de cambio: Automático
+          Tracción: Trasera
+          Color: Negra
+          Tapicería: Asiento de piel en color negro
+          Llaves (si/no):  SI (1 Juego)
+          Documentación (si/no)	: SI
+          Arranca:	SI
+          Kilometraje:	67.761 km
+          Señales advertencia:  No
+          Otros si procede: ITV Caducada en abril 2025
+          
+          
+           Lote 2: Vehículo: Tipo de vehículo Scooter. Marca:	YAMAHA
+          Modelo	N-MAX  Nº de plazas	2
+          Matrícula: 2821 LPF
+          Nº de bastidor: MH3SEG451000004906
+          Contraseña de homologación: E13*168/2013*00949*00               País de matriculación: 	España
+          Fecha de matriculación: 04/05/2021
+          Fecha de primera matriculación:	04/05/2021   
+          Cilindrada: 125 cc. Potencia:	12 cv (9.kw)
+          Tipo de combustible: Gasolina
+          Tipo de cambio: Automático
+          Tracción:Trasera                                                                      Color:Gris Oscura Tapicería	Asiento de piel en color negro
+          Otros (Si procede)	Top Case. Manoplas en manillar
+          Llaves (si/no): SI (1 Juego)
+          Documentación (si/no) SI                                                                    Motor:El motor no arranca. El cuadro no enciende
+          Bajos:No muestra presencia ni de óxido ni otros daños ni partes descolgadas
+          Arranca: NO
+          Kilometraje: Se desconoce
+          Señales advertencia Se desconoce, no se enciende el cuadro
+          Otros si procede:ITV Caducada 04-05-2025
+          
+          
+           </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JV-2026-269362&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JV-2026-269362"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JV-2026-269362&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JV-2026-269362">Más... (Referencia SUB-JV-2026-269362)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R1586002025</h3>
+                <h4>U.R. SUBASTAS GALICIA - A CORUÑA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>FURGONETA 5178JPV  DACIA  DOKKER </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R1586002025&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R1586002025"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R1586002025&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R1586002025">Más... (Referencia SUB-AT-2026-26R1586002025)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R2886002072</h3>
+                <h4>U.R. SUBASTAS MADRID - MADRID (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>100% PLENO DOMINIO.FURGONETA RENAULT MODELO KANGOO COMBI 1.5 DCI EXPRESSION 85.MATRÍCULA  7771KHM </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R2886002072&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R2886002072"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R2886002072&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R2886002072">Más... (Referencia SUB-AT-2026-26R2886002072)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R2886002074</h3>
+                <h4>U.R. SUBASTAS MADRID - MADRID (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>FURGONETA, marca OPEL modelo VIVARO. Matrícula: 6637LJR </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R2886002074&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R2886002074"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R2886002074&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R2886002074">Más... (Referencia SUB-AT-2026-26R2886002074)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4186002068</h3>
+                <h4>U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 0400LSF  VOLKSWAGEN  T-CROSS </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002068&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4186002068"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002068&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4186002068">Más... (Referencia SUB-AT-2026-26R4186002068)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4186002083</h3>
+                <h4>U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 1339FDW  MAZDA  MAZDA 6 </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002083&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4186002083"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002083&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4186002083">Más... (Referencia SUB-AT-2026-26R4186002083)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4586002055</h3>
+                <h4>U.R. SUBASTAS CASTILLA-MANCHA - TOLEDO (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>TRACTOCAMION 4907FJW  SCANIA  R 500 LA4X2MNA </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4586002055&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4586002055"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4586002055&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4586002055">Más... (Referencia SUB-AT-2026-26R4586002055)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4586002056</h3>
+                <h4>U.R. SUBASTAS CASTILLA-MANCHA - TOLEDO (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>TRACTOCAMION 6126HRR  SCANIA  R 500 LA4X2MNA </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4586002056&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4586002056"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4586002056&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4586002056">Más... (Referencia SUB-AT-2026-26R4586002056)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4586002057</h3>
+                <h4>U.R. SUBASTAS CASTILLA-MANCHA - TOLEDO (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>TRACTOCAMION 9216GZZ  SCANIA  R 500 LA4XMNA </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4586002057&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4586002057"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4586002057&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4586002057">Más... (Referencia SUB-AT-2026-26R4586002057)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4586002058</h3>
+                <h4>U.R. SUBASTAS CASTILLA-MANCHA - TOLEDO (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>TRACTOCAMION 9514HCT  SCANIA  R 500 LA4X2MNA </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4586002058&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4586002058"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4586002058&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4586002058">Más... (Referencia SUB-AT-2026-26R4586002058)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JA-2026-261659</h3>
+                <h4>Sección Civil e Instrucción TI La Bañeza. Plz.n 2 - BAÑEZA </h4>
+                <p>Expediente: 0119/21</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p> REMOLQUE AGRICOLA, MARCO J. GARCIA, MODEL B-2-15-T2, CON BASTIDOR JGI0277 Y MATRICULA E-5638-BFY </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JA-2026-261659&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JA-2026-261659"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JA-2026-261659&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JA-2026-261659">Más... (Referencia SUB-JA-2026-261659)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JA-2026-269636</h3>
+                <h4>Sección Social TI de Vigo. Plz.n 5 - VIGO </h4>
+                <p>Expediente: 0026/26</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>VEHICULO MARCA PEUGEOT MODELO PARTNER BEEPEE ACCESS, MATRICULA 6241KDM </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JA-2026-269636&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JA-2026-269636"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JA-2026-269636&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JA-2026-269636">Más... (Referencia SUB-JA-2026-269636)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JC-2026-261156 (18 lotes)</h3>
+                <h4>Servicio de Gestión Subastas de Murcia - MURCIA </h4>
+                <p>Expediente: 1147/25</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>Subasta con varios lotes. Lote 1: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L01. Finca registral 21166. Finca rústica, con riego de las aguas de la Comunidad de Regantes de Campotejar, de 31.418 m2 (36.988 m2 según catastro), en La Espada - Molina de Segura (la finca está arrendada hasta 2029 al mismo acreedor hipotecario, cuyo crédito privilegiado ha sido calificado como contingente. No está pagando la renta pactada). Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Devolución inmediata de los depósitos.
+          
+           Lote 2: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L02. Finca registral 21152. Finca rústica, con riego de las aguas de la Comunidad de Regantes de Campotejar, de 17.180 m2 (17.680 m2, según catastro), en Comala - Molina de Segura (la finca está arrendada hasta 2029 al mismo acreedor hipotecario, cuyo crédito privilegiado ha sido calificado como contingente. No está pagando la renta pactada). Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Devolución inmediata de los depósitos. Lote 3: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L03. Finca registral 8414. Finca rústica, con riego de las aguas de la Comunidad de Regantes de Campotejar, de 11.068,20 m2 en Comala - Molina de Segura  (la finca está arrendada hasta 2029 al mismo acreedor hipotecario, cuyo crédito privilegiado ha sido calificado como contingente. No está pagando la renta pactada). Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Devolución inmediata de los depósitos. Lote 4: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L04. Finca registral 13931. Se subasta el 12,5% indiviso de la plena propiedad de una finca rústica de 12.857 m2, QUE NO SE HA PODIDO IDENTIFICAR, de la que se ha suspendido la inscripción registral de 520,27 m2, en Paraje Campotejar - Molina de Segura (esta porción indivisa se vende libre de cargas registrales, cancelándose respecto a ella la hipoteca que recae sobre toda la finca, que seguirá gravando la parte no subastada). Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Devolución inmediata de los depósitos. Para participar hay que hacer un DEPÓSITO DE 1.000 euros Lote 5: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L05. Finca registral 35116. Se subasta el 12,5% indiviso de la plena propiedad de una finca rústica, con riego de las aguas de la Comunidad de Regantes de Campotejar, de 13.434  m2, en Comala - Molina de Segura (toda la finca está arrendada hasta 2029 al mismo acreedor hipotecario, cuyo crédito privilegiado ha sido calificado como contingente. No está pagando la renta pactada). Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Devolución inmediata de los depósitos. Para participar hay que hacer un DEPÓSITO DE 1.000 euros Lote 6: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L06. Finca registral 35118. Se subasta el 12,5% indiviso de la plena propiedad de una Finca rústica, con riego de las aguas de la Comunidad de Regantes de Campotejar, de 41.068,50 m2, en Comala - Molina de Segura  (toda la finca está arrendada hasta 2029 al mismo acreedor hipotecario, cuyo crédito privilegiado ha sido calificado como contingente. No está pagando la renta pactada). Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Devolución inmediata de los depósitos. Lote 7: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L07. Finca registral 49552. Se subasta el 12,5% indiviso de la plena propiedad de una finca rústica de 2.236 m2 en el Paraje Campotejar - Molina de Segura que NO HA PODIDO SER IDENTIFICADA por su descripción registral, desconociéndose si existe realmente (sin acreedores privilegiados especiales). Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Devolución inmediata de los depósitos. Para participar hay que hacer un DEPÓSITO DE 1.000 euros Lote 8: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L08. Finca registral 9468. Se subasta el 12,5% indiviso de la plena propiedad de una  vivienda unifamiliar con almacén, en Archena (la vivienda está siendo ocupada por familiares de los concursados) (existe un embargo sobre otra parte indivisa, que no será cancelado registralmente). Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Devolución inmediata de los depósitos Lote 9: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L09. Finca registral 5890. Se subasta 12,5% indiviso de la plena propiedad de una finca rústica de de 2.500 m2 en Archena (1.358 m2 según catastro), sobre la que se han tramitado dos expedientes de expropiación de 62,48 m2 y 0,68 m2 por la Demarcación de Carreteras del Estado. Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Devolución inmediata de los depósitos. Para participar hay que hacer un DEPÓSITO DE 1.000 euros Lote 10: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L10. Finca registral 19145. Se subasta el 12.5% de la plena propiedad una acción o dotación de agua del denominado Pozo Ibiza, en Jumilla. Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Devolución inmediata de los depósitos. Para participar hay que hacer un DEPÓSITO DE 1.000 euros Lote 11: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L11. Finca registral 24638. Lote formado por diez acciones o dotaciones de agua del denominado Pozo Ibiza, en Jumilla. Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Devolución inmediata de los depósitos. Lote 12: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L12. Finca registral 19379. Lote formado por tres acciones o dotaciones de agua del denominado Pozo Ibiza, en Jumilla. Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Devolución inmediata de los depósitos. Lote 13: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L13.  Lote compuesto por los derechos hereditarios del concursado  en la herencia de su madre. Dentro del haber hereditario de la madre se incluye el 4,17 % indiviso de la plena propiedad de siete fincas registrales, cuyo 12,5%, propiedad del concursado, también es subastado dentro de los lotes 4, 5, 6, 7, 8, 9, y 10 de esta subasta. Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Devolución inmediata de los depósitos. Para participar hay que hacer un DEPÓSITO DE 1.000 euros Lote 14: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L14 - Furgoneta marca Fiat -modelo DOBLO (está averiada). Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Los depósitos se devuelven inmediatamente. Para participar hay que hacer un DEPÓSITO DE 1.000 euros Lote 15: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L15 - Furgoneta marca Peugeot - modelo PARTNER (está siendo utilizada por el concursado). Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Los depósitos se devuelven inmediatamente. Para participar hay que hacer un DEPÓSITO DE 1.000 euros Lote 16: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L16 - Vehículo marca BMW X3 SUV - modelo X3 (está averiado). Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Los depósitos se devuelven inmediatamente. Para participar hay que hacer un DEPÓSITO DE 1.000 euros
+          
+           Lote 17: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L17 - Furgoneta marca Citroën - modelo JUMP (está averiado. Dado de baja temporal desde 2018. Sin documentación original). Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Los depósitos se devuelven inmediatamente. Para participar hay que hacer un DEPÓSITO DE 1.000 euros Lote 18: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 261156L18 - Vehículo Tractor marca Same - modelo FRUTTETO. Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Los depósitos se devuelven inmediatamente. Para participar hay que hacer un DEPÓSITO DE 1.000 euros </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JC-2026-261156&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JC-2026-261156"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JC-2026-261156&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JC-2026-261156">Más... (Referencia SUB-JC-2026-261156)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JC-2026-267320 (2 lotes)</h3>
+                <h4>Servicio de Gestión Subastas de Murcia - MURCIA </h4>
+                <p>Expediente: 0842/25</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>Subasta con varios lotes. Lote 1: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 267320L01. Finca registral 25998. Piso, con plaza de garaje y trastero, en La Unión (vivienda habitual del concursado) (puja mínima: 37.151,14 euros, correspondiente al 70% del valor de subasta) (se vende libre de cargas registrales). Durante la celebración de la subasta no serán visibles las pujas efectuadas. Si el precio ofrecido es del 70 por ciento del valor de subasta, el inmueble se adjudicará libre de cargas que garanticen créditos concursales, salvo que se publique otra cosa. No se admite la reserva de puja. No hay fase de prórroga, y el precio no puede mejorarse después del cierre de la subasta. Devolución inmediata de los depósitos. Lote 2: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 267320L02 - Vehículo turismo Peugeot 407 (está siendo usado por el concursado). Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Los depósitos se devuelven inmediatamente. Para participar hay que hacer un DEPÓSITO DE 1.000 euros </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JC-2026-267320&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JC-2026-267320"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JC-2026-267320&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JC-2026-267320">Más... (Referencia SUB-JC-2026-267320)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JV-2026-269216</h3>
+                <h4>ORGA- Oficina de Recuperación y Gestión de Activos - MADRID </h4>
+                <p>Expediente: 0014/18</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>VEHICULO: HYUNDAI TUCSON IX 35.
+          Matrícula: 8893 JSG
+          Fecha de 1ª matriculación:	23-08-2016
+          Contraseña de homologación: E11*2007/46*2724*03
+          Bastidor: TMAJ3812HHJ243776
+          Kilómetros:160.000 KM (Según informe policial)
+          Carburante: GASOLINA
+          Cilindrada: 1591.0 c.c.
+          Potencia: 130.0 KW / 11.61 CVF
+          Documentación y llaves: POSEE DOCUMENTACIÓN Y LLAVES
+          ITV:	ITV Previa matriculación efectuada en 23/08/2016 estando caducada desde el 23/08/2020
+          Cargas subsistentes: No constan cargas registrales, ni impagos del I.V.T.M.
+          
+           </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JV-2026-269216&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JV-2026-269216"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JV-2026-269216&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JV-2026-269216">Más... (Referencia SUB-JV-2026-269216)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JV-2026-269498</h3>
+                <h4>ORGA- Oficina de Recuperación y Gestión de Activos - MADRID </h4>
+                <p>Expediente: 0064/26</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>SUBASTA VEHÍCULO ROLLS ROYCE </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JV-2026-269498&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JV-2026-269498"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JV-2026-269498&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JV-2026-269498">Más... (Referencia SUB-JV-2026-269498)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JA-2026-266851</h3>
+                <h4>Sección Social TI de Pamplona/Iruña. Plz.n 3 - PAMPLONA/IRUÑA </h4>
+                <p>Expediente: 0069/24</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 23/12/2026 a las 18:00:00]</p>
+                <p>MATRICULA N°: 0578-JRL
+          MARCA Y MODELO: RENAULT MEGANE SPORT TOURER DIESEL </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JA-2026-266851&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JA-2026-266851"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JA-2026-266851&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JA-2026-266851">Más... (Referencia SUB-JA-2026-266851)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JC-2026-266214 (5 lotes)</h3>
+                <h4>Servicio de Gestión Subastas de Murcia - MURCIA </h4>
+                <p>Expediente: 0014/26</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 23/12/2026 a las 18:00:00]</p>
+                <p>Subasta con varios lotes. Lote 1: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 266214L01 - Furgoneta Mercedes Benz. Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Los depósitos se devuelven inmediatamente. Para participar hay que hacer un DEPÓSITO DE 1.000 euros Lote 2: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 266214L02 - Furgoneta Renault Master. Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Los depósitos se devuelven inmediatamente. Para participar hay que hacer un DEPÓSITO DE 1.000 euros Lote 3: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 266214L03 - Lote compuesto por utillaje diverso (cepillo compactador S650PL, marca Sthil, carretilla y cargador de baterías eléctricas R60-20, marca Sthil, soldador R Euromig MIG304, marca Eurotrod, doblador de tubos prensa, aparato de aire acondicionado Inverte, marca Daitasu y hormigonera 130L). Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Los depósitos se devuelven inmediatamente. Para participar hay que hacer un DEPÓSITO DE 1.000 euros
+          
+           Lote 4: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 266214L04 - Lote compuesto por materiales de construcción, de pintura,  eléctrico e informático, cristales y mobiliario. Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Los depósitos se devuelven inmediatamente. Para participar hay que hacer un DEPÓSITO DE 1.000 euros Lote 5: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 266214L05 - Lote compuesto por derechos de crédito que no son de dudoso cobro, cuya reclamación judicial no se ha iniciado. Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Los depósitos se devuelven inmediatamente. Para participar hay que hacer un DEPÓSITO DE 1.000 euros </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JC-2026-266214&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JC-2026-266214"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JC-2026-266214&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JC-2026-266214">Más... (Referencia SUB-JC-2026-266214)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R2886002064</h3>
+                <h4>U.R. SUBASTAS MADRID - MADRID (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 28/12/2026 a las 18:00:00]</p>
+                <p>TURISMO: MARCA AUDI, MODELO A5 SPORTBACK, MATRÍCULA 8886HWN </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R2886002064&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R2886002064"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R2886002064&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R2886002064">Más... (Referencia SUB-AT-2026-26R2886002064)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R2886002073</h3>
+                <h4>U.R. SUBASTAS MADRID - MADRID (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 28/12/2026 a las 18:00:00]</p>
+                <p>TURISMO, Marca: JIMINI Modelo: COOPER S MATRÍCULA 8100KRL </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R2886002073&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R2886002073"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R2886002073&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R2886002073">Más... (Referencia SUB-AT-2026-26R2886002073)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4686002051</h3>
+                <h4>U.R. SUBASTAS VALENCIA - VALENCIA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 28/12/2026 a las 18:00:00]</p>
+                <p>TURISMO NACIONAL/IMPORTAC 8563KBH  TOYOTA  TOYOTA C-HR </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4686002051&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4686002051"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4686002051&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4686002051">Más... (Referencia SUB-AT-2026-26R4686002051)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JA-2026-268924</h3>
+                <h4>Servicio de Gestión Subastas de València - VALENCIA </h4>
+                <p>Expediente: 0222/21</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 28/12/2026 a las 18:00:00]</p>
+                <p>VEHICULO A MOTOR, marca LAND ROVER, modelo RANGE ROVER
+          EVOQUE, MATRÍCULA Nº 8486 JLB, NÚMERO BASTIDOR SALVA2BN1GH113659. </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JA-2026-268924&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JA-2026-268924"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JA-2026-268924&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPMTUyWXF4SXNXSmp4U2lPYVQ0ZVkwWHJSNGNUN2Z0SEFLbmhpQ1lwOHB6Mm9EVnRLN2M1cm10bnhENG42dzI2T2h4THErb1RScWlJdkRDWW5xUnFoWlRleDdmVElrcll0VFhmMFp3SUt0YitUUXZ6VlVOendRMVk4aHI2WHYyNy9vMGJ1VDZYZ2Y4dVJ6a1I0Z0U3ZnJQd0pqbXpNQjRvRDFlc0RmNENmdTlWOUk4L3RuMmlFU1AzbVNyT2JHbVhoeWo3UnZGZlp3VlBBajdDM0M5dmtSVDdmQkxCaTFtcFd0ZU1FYkJqNzVqSi9jUVpkb0FzbUlhOTMyc002NERoTjlFVU1Lb1F5N1lqS3RZYmdzL1Z3R0xJbHpaREpXQi9RRktoYkZaNitSd0hhY2VSZ0tQOGhkZmdNY2MraUZmY05nPT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JA-2026-268924">Más... (Referencia SUB-JA-2026-268924)</a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+          <div class="paginar">
+            <p class="linkSubir">
+              <a href="#top">subir</a>
+            </p>
+          </div>
+          <div class="paginar2">
+            <ul/>
+          </div>
+        </div> <!-- /contenido -->
+      </div> <!-- /contenedor -->
+    </div> <!-- #cuerpo -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="franjaMenu">
+          <ul>
+            <li><a href="https://subastas.boe.es/textoPolitica.php" target="_blank" title="Abre nueva ventana">Acerca del Portal</a></li>
+          </ul>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p>Agencia Estatal Bolet&#xED;n Oficial del Estado</p>
+        <p><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/lib/js/desplegable.js"></script>
+  </body>
+</html>

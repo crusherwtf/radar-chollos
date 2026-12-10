@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title>Portal de Subastas Electr&#xF3;nicas</title>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="format-detection" content="telephone=no">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="Keywords" content="Subastas">
+    <meta name="Description" content="Portal de Subastas de la Agencia Estatal Bolet&#xED;n Oficial del Estado">
+    <!--[if lt IE 10]>
+    <link rel="stylesheet" type="text/css" href="/estilos/subastas_ie9.css" />
+    <![endif]-->
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="/estilos/subastas_ie8.css" />
+    <![endif]-->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="icon" href="/favicon.ico" type="image/x-icon" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png"/>
+    <link rel="stylesheet" href="/estilos/portalSubastas.css" title="comun" type="text/css"/>
+    <link rel="stylesheet" href="/estilos/buscar.css" title="comun" type="text/css"/>
+  </head>
+  <body>
+    <!-- Cabecera -->
+    <div id="cabecera">
+      <!-- Accesibilidad -->
+      <ul class="fuera">
+        <li><a accesskey="c" href="#contenido">Ir a contenido</a></li>
+      </ul>
+      <!-- Comienza la franja blanca con logos y enlaces a la derecha -->
+      <div id="logoInicio">
+        <span class="pc tablet" id="logoPresidenciaMovil">
+          <a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia">
+            <img src="/imagenes/logoMPRmovil.png" alt="Ministerio de la Presidencia">
+          </a>
+        </span>
+        <span id="logoPresidencia">
+          <a href="https://www.mpr.gob.es/" title="Ir al Ministerio de la Presidencia">
+            <img src="/imagenes/logoMPR.png" srcset="/imagenes/logoMPR.svg" alt="Ministerio de la Presidencia">
+          </a>
+        </span>
+        <span class="movil">
+          <a href="/" title="Ir a la p&#xE1;gina de inicio">
+            <img alt="Portal de Subastas" src="/imagenes/portal_subastas_270.png" srcset="/imagenes/portal_subastas_270.svg" />
+          </a>
+        </span>
+      </div><!-- Fin de logoInicio -->
+      <h1>
+        <a href="/" title="Ir a la p&#xE1;gina de inicio">
+          Portal de Subastas
+        </a>
+      </h1>
+      <p class="fuera">Portal de Subastas de la Agencia Estatal Bolet&#xED;n Oficial del Estado</p>
+      <span id="logoBOE">
+        <a href="https://www.boe.es" title="Ir a la p&#xE1;gina de la Agencia Estatal Bolet&#xED;n Oficial del Estado">
+          <img src="/imagenes/logo_boe.png"  alt="Agencia Estatal Bolet&#xED;n Oficial del Estado">
+        </a>
+      </span>
+    </div> <!-- #cabecera -->
+    <!-- Cuerpo -->
+    <div id="cuerpo">
+      <div id="top" class="banda-menu">
+        <div id="menu_principal" class="menu-wrapper">
+          <ul>
+            <li class="inicio pc tablet">
+              <a href="https://subastas.boe.es/index.php"><span>Inicio</span></a>
+            </li>
+            <li class="buscar">
+              <a href="https://subastas.boe.es/subastas_ava.php">
+                <span class="pc tablet">Buscar</span>
+                <span class="movil"><img alt="Buscar" src="/imagenes/logoBuscar_blanco.png" srcset="/imagenes/logoBuscar_blanco.svg"></span>
+              </a>
+            </li>
+            <li class="ayuda">
+              <a href="https://subastas.boe.es/ayuda.php">
+                <span class="pc tablet">Ayuda</span>
+                <span class="movil"><img alt="Ayuda" src="/imagenes/ayuda.png" srcset="/imagenes/ayuda.svg"></span>
+              </a>
+            </li>
+            <li  class="botonAcceso ico_acceso">
+              <a href="https://subastas.boe.es/acceso.php">
+                <span class="tablet pc">
+                  Iniciar sesi&#xF3;n<span class="luz">Pulse para acceder o registrarse como usuario en el Portal de Subastas</span>
+                </span>
+                <span class="movil"><img alt="Iniciar sesi&#xF3;n" src="/imagenes/logoAcceso.png" srcset="/imagenes/logoAcceso.svg"></span>
+              </a>
+            </li> 
+          </ul>
+        </div><!-- #menu_principal -->
+      </div><!-- .banda-menu -->
+      <p class="disclaimer">
+        <span id="fechaOficial">%73228000, %10 104 %de la noche 104 %2026</span>
+        <span id="horaOficial">%20:%12:%0</span>
+        <span id="usoHorario" title="Hora Central Europea / Central European Time">CET</span>
+      </p>
+      <script>
+         var hoy = new Date(2026,12-1,10,20,20,28); 
+         function reloj(){
+            var hora = hoy.getHours(); 
+            var minutos = hoy.getMinutes(); 
+            var segundos = hoy.getSeconds(); 
+            if (hora<=9) hora = "0" + hora; 
+            if (minutos<=9) minutos = "0" + minutos; 
+            if (segundos<=9) segundos = "0" + segundos; 
+            var horaFinal = hora + ":" + minutos + ":" + segundos; 
+            var dia = new Array('Domingo','Lunes','Martes','Mi&#xe9;rcoles','Jueves','Viernes','S&#xe1;bado'); 
+            var mes = new Array('Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'); 
+            var anio = hoy.getFullYear(); 
+            var fecha = dia[hoy.getDay()] + ', ' + hoy.getDate() + ' de '  + mes[hoy.getMonth()] + ' de ' + anio ; 
+
+            document.getElementById('fechaOficial').innerHTML = fecha;
+            document.getElementById('horaOficial').innerHTML = horaFinal;
+
+            hoy.setSeconds(hoy.getSeconds() +1);
+            setTimeout('reloj()',1000);
+         } 
+         reloj();
+      </script>
+      <div id="contenedor">
+        <div id="contenido">
+          <h2>Subastas. Búsqueda avanzada</h2>
+          <div>
+            <ul class="navlist">
+              <li class="label"><a href="./subastas_ava.php?accion=&amp;id_busqueda=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0," >B&#xFA;squeda</a></li>
+              <li class="label"><a href="./subastas_ava.php?accion=Mas&amp;id_busqueda=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0," class="current">Resultados</a></li>
+              <li class="label"><a href="./subastas_ava.php?accion=Fav&amp;id_busqueda=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0," class="guardar">Guardar<span class="pc tablet"> b&#xFA;squeda</span><img src="/imagenes/logoMiBOE_azul.png" srcset="/imagenes/logoMiBOE_azul.svg" alt="Sesi&#xF3;n activa"/></a></li>
+            </ul>
+          </div>
+          <div class="paginar">
+            <p>Resultados 1 a 17 de 17</p>
+          </div>
+          <div class="paginar2">
+            <ul/>
+          </div>
+          <div class="listadoResult">
+            <ul>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4186002040</h3>
+                <h4>U.R. SUBASTAS ANDALUCÍA 41 - SEVILLA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>19,80% DE LAS PARTICIPAC SOC  DE LA ENTIDAD DEHESAS BENAJARAFE SL (B14969497) </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002040&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4186002040"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4186002040&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4186002040">Más... (Referencia SUB-AT-2026-26R4186002040)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JV-2026-269349</h3>
+                <h4>Sección Social TI de Barcelona. Plz.n 23 - BARCELONA </h4>
+                <p>Expediente: 0156/26</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 14/12/2026 a las 18:00:00]</p>
+                <p>bienes muebles fruteria </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JV-2026-269349&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JV-2026-269349"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JV-2026-269349&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JV-2026-269349">Más... (Referencia SUB-JV-2026-269349)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002206</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>JOYAS,ARTE,ANTIGÜEDADES </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002206&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002206"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002206&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002206">Más... (Referencia SUB-AT-2026-26R0886002206)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002207</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>JOYAS,ARTE,ANTIGUEDA 5-26 RELOJ CARTIER EN ORO 18 KT. </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002207&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002207"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002207&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002207">Más... (Referencia SUB-AT-2026-26R0886002207)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002208</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>JOYAS,ARTE,ANTIGUEDA 17-26 RELOJ MARCA VAN DER BAUWEDE </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002208&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002208"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002208&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002208">Más... (Referencia SUB-AT-2026-26R0886002208)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002209</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>JOYAS,ARTE,ANTIGUEDA 11-26 RELOJ BVLGARI EN ORO 18 KT. </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002209&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002209"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002209&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002209">Más... (Referencia SUB-AT-2026-26R0886002209)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002210</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>JOYAS,ARTE,ANTIGUEDA 13-26 RELOJ MARCA BREITLING. </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002210&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002210"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002210&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002210">Más... (Referencia SUB-AT-2026-26R0886002210)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002211</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>JOYAS,ARTE,ANTIGUEDA 15-26 RELOJ CHOPARD EN PLATINO </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002211&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002211"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002211&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002211">Más... (Referencia SUB-AT-2026-26R0886002211)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0886002212</h3>
+                <h4>U.R. SUBASTAS CATALUÑA - BARCELONA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>JOYAS,ARTE,ANTIGUEDA 18-26 RELOJ CARTIER EN ORO 18 KT. </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002212&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0886002212"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0886002212&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0886002212">Más... (Referencia SUB-AT-2026-26R0886002212)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R2886002071</h3>
+                <h4>U.R. SUBASTAS MADRID - MADRID (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>500 PARTICIPACIONES DE LA ENTIDAD SOFTWARE DREAMS, S.L, CON NIF B29446895 </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R2886002071&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R2886002071"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R2886002071&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R2886002071">Más... (Referencia SUB-AT-2026-26R2886002071)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4686002047</h3>
+                <h4>U.R. SUBASTAS VALENCIA - VALENCIA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>OTROS BIENES Y DEREC 301 PARTICIP SOC KING SHOCKS EUROPA SL </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4686002047&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4686002047"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4686002047&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4686002047">Más... (Referencia SUB-AT-2026-26R4686002047)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R4686002048</h3>
+                <h4>U.R. SUBASTAS VALENCIA - VALENCIA (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>OTROS BIENES Y DEREC 2970 PARTICIP SOC HERRADOR MOTOSPORT, SL </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4686002048&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R4686002048"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R4686002048&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R4686002048">Más... (Referencia SUB-AT-2026-26R4686002048)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JA-2026-269328 (23 lotes)</h3>
+                <h4>Sección Civil TI Salamanca. Plz.n 7 - SALAMANCA </h4>
+                <p>Expediente: 0365/25</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 21/12/2026 a las 18:00:00]</p>
+                <p>Subasta con varios lotes. Lote 1: Reloj Frederique Constant FC-718KWWM4H9 Lote 2: Reloj Montblanc 1858 126912 (esfera color azul) Lote 3: Reloj Ref. 117/129373 1858 ICED SEA AUTOMATIC
+          DATE 41 mm(esfera color verde) Lote 4: Reloj Classic Worldtimer FC-718KWM4H6 (esfera
+          color verde) Lote 5: Reloj Frederique Constant FC391SB4NH6B Lote 6: Reloj Ref. 117/13402 ICED SEA AUTOMÁTICO
+          (esfera color blanca) Lote 7: Montblanc Star Legacy Automatic Date 39 mm
+          (esfera color azul) Lote 8: Collar de perlas. Rf. 9-132-9008. Cierre de oro
+          18 kilates. 31 perlas. Lote 9: Sortija de oro blanco brillante. Rf 144/13008 Lote 10: Reloj Frederique Constant FC391SGR4NH6 Highlife Lote 11:  Reloj Frederique Constant FC-391WN4NH6 Lote 12: Reloj Frederique Constant FC-716GR3H6 Lote 13: Reloj Rf 1017-138. Nº caja5437816 Lote 14: Sortija de oro de 18 kilates con perla. Rf
+          9/13001 Lote 15: Juego de Pendientes. Ref 1102/12003. Cierre omega con oro de 18 kilates y zafiros. Lote 16: Reloj Rf. 170/MOA10621 Riviera 10621 automático, ventanilla de fecha – 42mm Lote 17: Juego de pendientes de oro de 18 kilates con
+          brillantes y cuarzo rosa. Lea Berlain Lote 18: Lote de 5 brillantes. Rf. 10008/12 Lote 19: Cadena de oro 18 kilates de
+          calabrotes. Peso: 22,56 gr. 5225 € = 231,60 €/gramo. Rf. 9/112/11013 Lote 20: Sortija agua marina y oro blanco de 18 kilates.
+          Rf. 36/13002 Lote 21: Bolso Mont Blanc color azul. Rf. 117/128 553 Lote 22: Reloj BAUM MERCIER Rf. 170/MOA10827 Riviera
+          Automatic watch 41mm Lote 23: Juego de anillos de oro de 18 kilates con rubies, zafiros y esmeraldas </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JA-2026-269328&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JA-2026-269328"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JA-2026-269328&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JA-2026-269328">Más... (Referencia SUB-JA-2026-269328)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JC-2026-266214 (5 lotes)</h3>
+                <h4>Servicio de Gestión Subastas de Murcia - MURCIA </h4>
+                <p>Expediente: 0014/26</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 23/12/2026 a las 18:00:00]</p>
+                <p>Subasta con varios lotes. Lote 1: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 266214L01 - Furgoneta Mercedes Benz. Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Los depósitos se devuelven inmediatamente. Para participar hay que hacer un DEPÓSITO DE 1.000 euros Lote 2: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 266214L02 - Furgoneta Renault Master. Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Los depósitos se devuelven inmediatamente. Para participar hay que hacer un DEPÓSITO DE 1.000 euros Lote 3: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 266214L03 - Lote compuesto por utillaje diverso (cepillo compactador S650PL, marca Sthil, carretilla y cargador de baterías eléctricas R60-20, marca Sthil, soldador R Euromig MIG304, marca Eurotrod, doblador de tubos prensa, aparato de aire acondicionado Inverte, marca Daitasu y hormigonera 130L). Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Los depósitos se devuelven inmediatamente. Para participar hay que hacer un DEPÓSITO DE 1.000 euros
+          
+           Lote 4: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 266214L04 - Lote compuesto por materiales de construcción, de pintura,  eléctrico e informático, cristales y mobiliario. Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Los depósitos se devuelven inmediatamente. Para participar hay que hacer un DEPÓSITO DE 1.000 euros Lote 5: SUBASTA CONCURSAL CON PUJA SECRETA. Id. lote: 266214L05 - Lote compuesto por derechos de crédito que no son de dudoso cobro, cuya reclamación judicial no se ha iniciado. Durante la celebración de la subasta no serán visibles las pujas efectuadas. Salvo que se publique otra cosa, el lote se adjudicará por un precio mínimo de de 100 euros, libre de cargas que garanticen créditos concursales. No se admite la reserva de puja. No hay fase de prórroga. El precio no puede mejorarse después del cierre de la subasta. Los depósitos se devuelven inmediatamente. Para participar hay que hacer un DEPÓSITO DE 1.000 euros </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JC-2026-266214&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JC-2026-266214"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JC-2026-266214&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JC-2026-266214">Más... (Referencia SUB-JC-2026-266214)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-NN-2026-1676076</h3>
+                <h4>Notaría de María Desamparados Messana Salinas - Massamagrell </h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 23/12/2026 a las 18:00:00]</p>
+                <p>Ver detalle en contenido subasta </p>
+                <a href="./detalleSubasta.php?idSub=SUB-NN-2026-1676076&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-NN-2026-1676076"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-NN-2026-1676076&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-NN-2026-1676076">Más... (Referencia SUB-NN-2026-1676076)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-AT-2026-26R0686002007</h3>
+                <h4>E.R. SUBASTAS.SEDE BADAJOZ - BADAJOZ (AEAT)</h4>
+                <p>Estado: Celebrándose - [Conclusión prevista: 28/12/2026 a las 18:00:00]</p>
+                <p>3.000 PARTICIPACIONES SOCIALES INVERSIONES Y EXPLOTACIONES SABOR A SAL NIF B01876861 (7,10%) </p>
+                <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0686002007&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-AT-2026-26R0686002007"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-AT-2026-26R0686002007&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-AT-2026-26R0686002007">Más... (Referencia SUB-AT-2026-26R0686002007)</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="resultado-busqueda">
+                <h3>SUBASTA SUB-JA-2026-269787</h3>
+                <h4>Sección Social TI de Barcelona. Plz.n 5 - BARCELONA </h4>
+                <p>Expediente: 1528/24</p>
+                <p>Estado: Celebrándose - [Conclusión prevista: 28/12/2026 a las 18:00:00]</p>
+                <p>BIENES MUEBLES. MOBILIARIO INDUSTRIAL DESCRITO EN EL EDICTO </p>
+                <a href="./detalleSubasta.php?idSub=SUB-JA-2026-269787&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-defecto" title="Subasta SUB-JA-2026-269787"> </a>
+                <ul>
+                  <li class="puntoHTML">
+                    <a href="./detalleSubasta.php?idSub=SUB-JA-2026-269787&amp;idBus=QW5Zd3ZPaEp5MDdXQkovNTlLc3pPNDRhQSsrendrVVhxK0lHZjc2V0tJVzNsZjlNdEdWeFc3SVhYVHJxSmFjaFNJb3ZmN1hobzQ0MXY2Mmt2MUlUb3hVRER6eFYycm9TbXErLy9say9NVmVIa3F2Nm1JQU9hazg2ZUg4SEg0d1BlSGdqK1gyalh4VnkzR3R2dXRrMmcwS3ZOdWVLQTIra3NLNmQyeGVKNnVvaEg1QXZLOGltYy9OdVI3eGlqbnZCTkk5L3g2SXlYdlRwNFZsZE1VeFYrbmZoUkJnUGNXYUYyTllRSURTT3BjN3JBZlMzcmwzb0toRUlkWklUa1d6RkFvMkhYbkxJSjNPVlpUTDE0a1ZhMWUrREhDK0t3UTJrK2t2bkN0M2ZCQXIzTXFPNDVLQXEwRlBHTm1ialMrWVFrTTBoTlVSMHF1MHU1TTVIVkNqVHd3PT0,--500" class="resultado-busqueda-link-otro" title="Subasta SUB-JA-2026-269787">Más... (Referencia SUB-JA-2026-269787)</a>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+          <div class="paginar">
+            <p class="linkSubir">
+              <a href="#top">subir</a>
+            </p>
+          </div>
+          <div class="paginar2">
+            <ul/>
+          </div>
+        </div> <!-- /contenido -->
+      </div> <!-- /contenedor -->
+    </div> <!-- #cuerpo -->
+    <div id="pie">
+      <div id="menuPie">
+        <div class="franjaMenu">
+          <ul>
+            <li><a href="https://subastas.boe.es/textoPolitica.php" target="_blank" title="Abre nueva ventana">Acerca del Portal</a></li>
+          </ul>
+        </div> <!-- .franjaMenu -->
+      </div> <!-- #menuPie -->
+      <div class="franja-pie">
+        <p>Agencia Estatal Bolet&#xED;n Oficial del Estado</p>
+        <p><abbr title="Avenida">Avda.</abbr> de Manoteras, 54 - 28050 Madrid</p>
+      </div>
+    </div> <!-- #pie -->
+    <script src="/lib/js/desplegable.js"></script>
+  </body>
+</html>
