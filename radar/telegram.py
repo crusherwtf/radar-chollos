@@ -2,6 +2,7 @@
 /stop deja de avisar; /estado responde con lo que vigila."""
 import json
 import os
+import time
 import urllib.error
 import urllib.request
 
@@ -22,12 +23,15 @@ class Bot:
             return None
         req = urllib.request.Request(f"{self.api}/{metodo}", data=json.dumps(datos).encode(),
                                      headers={"Content-Type": "application/json"})
-        try:
-            return json.load(urllib.request.urlopen(req, timeout=30))
-        except urllib.error.HTTPError as e:
-            print("[telegram] error", metodo, e.code, e.read()[:200])
-        except Exception as e:  # noqa: BLE001
-            print("[telegram] error", metodo, e)
+        for intento in range(3):   # cortes de red puntuales (visto 10-dic-2026: «connection reset by peer»)
+            try:
+                return json.load(urllib.request.urlopen(req, timeout=30))
+            except urllib.error.HTTPError as e:
+                print("[telegram] error", metodo, e.code, e.read()[:200])
+                return None
+            except Exception as e:  # noqa: BLE001
+                print("[telegram] error", metodo, e, f"(intento {intento + 1}/3)")
+                time.sleep(3 * (intento + 1))
         return None
 
     def procesar_mensajes(self, estado, resumen_estado=""):
