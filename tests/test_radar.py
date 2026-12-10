@@ -72,6 +72,8 @@ class Filtros(unittest.TestCase):
             # visto en el BOE real (10-dic-2026): «cierre omega» de unos pendientes no es un reloj Omega
             ("Juego de Pendientes. Cierre omega con oro de 18 kilates y zafiros.", "M", "oro"),
             ("Reloj Omega Seamaster", "M", "relojes"),
+            # visto en Escrapalia (10-dic-2026): maquinaria, no oro
+            ("Lote de briquetadora hidráulica, elevador de lingotes y horno fusor", "M", None),
         ]
         for texto, tipo, esperado in casos:
             c = F.categoria(texto, tipo)
@@ -161,3 +163,42 @@ class Telegram(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Escrapalia(unittest.TestCase):
+    """Lotes reales de Escrapalia guardados el 10-dic-2026 (tests/datos/escrapalia_lotes.json)."""
+    AHORA = dt.datetime(2026, 12, 10, 20, tzinfo=dt.timezone.utc)
+
+    def lotes(self):
+        from radar import escrapalia as E  # noqa: F401
+        with open(os.path.join(D, "escrapalia_lotes.json"), encoding="utf-8") as f:
+            return json.load(f)["data"]
+
+    def test_evaluar(self):
+        from radar import escrapalia as E
+        por_nombre = {x["name"].strip(): E.evaluar(x, self.AHORA) for x in self.lotes()}
+        self.assertIsNone(por_nombre["LOTE cantidad fundas par móvil IPhone"])      # fundas: basura
+        self.assertIsNone(por_nombre["Lote Cantidad de agua mineral botellas 500ml"])
+        self.assertIsNone(por_nombre["Citroen C3 1.5BlueHDi S&S Feel 100 / 22 / ETIQUETA C / 2213LYB"])  # no Tesla
+        ev = por_nombre["391 Teléfonos Samsung Galaxy A36 5G."]
+        self.assertEqual((ev["categoria"], ev["uds"]), ("electronica", 391))
+        self.assertEqual(por_nombre["Reloj color dorado marca Omega. Exp. 0144. L1"]["categoria"], "relojes")
+
+    def test_agrupa_por_evento_y_no_repite(self):
+        from radar import escrapalia as E
+        estado, enviados = {}, []
+        n = E.revisar(estado, enviados.append, lotes=self.lotes(), ahora=self.AHORA)
+        self.assertEqual(n, 14)                       # 13 Samsung + 1 Omega
+        resumen = [t for t in enviados if "lotes buenos" in t]
+        self.assertEqual(len(resumen), 2)             # 2 eventos (A36 y A56): un mensaje por evento, no 13
+        self.assertTrue(any("391 Teléfonos Samsung" in t for t in resumen))
+        self.assertTrue(any("Omega" in t for t in enviados))
+        self.assertLessEqual(len(enviados), 3)
+        enviados.clear()
+        self.assertEqual(E.revisar(estado, enviados.append, lotes=self.lotes(), ahora=self.AHORA), 0)
+        self.assertEqual(enviados, [])
+
+    def test_url_lote(self):
+        from radar import escrapalia as E
+        x = {"categoryHash": "moviles-y-tablet-1", "hash": "telefono-2"}
+        self.assertEqual(E.url_lote(x), "https://www.escrapalia.com/es/lote/moviles-y-tablet-1/telefono-2")

@@ -15,10 +15,10 @@ CATEGORIAS = [
     # «cierre omega» es un tipo de cierre de pendientes, no la marca
     ("relojes", "⌚ Reloj de marca", r"\brolex\b|(?<!cierre )\bomega\b|\bcartier\b|tag ?heuer|breitling|\biwc\b|\btudor\b|patek|"
                                     r"audemars|b(?:v|u|vu)lgari|chopard|baume|panerai|\blongines\b|hublot|jaeger|zenith|\btissot\b"),
-    ("oro", "🥇 Oro", r"lingote|monedas? de oro|\boro (de )?(18|24) ?k|\boro de ley\b|krugerrand|\bonzas? de oro"),
+    ("oro", "🥇 Oro", r"lingotes? de oro|monedas? de oro|\boro (de )?(18|24) ?k|\boro de ley\b|krugerrand|\bonzas? de oro"),
     ("electronica", "🎮 Electrónica", r"playstation|\bps5\b|nintendo switch|xbox series|steam deck|meta quest|"
                                       r"\bdji\b|\bdrones?\b|gopro|sony a7|alpha ?7|canon eos|nikon z|fujifilm x|\bleica\b|"
-                                      r"\bdyson\b|galaxy s2\d|galaxy z|thermomix|bang ?& ?olufsen|sonos"),
+                                      r"\bdyson\b|galaxy s2\d|galaxy z|galaxy a[3-5][5-9]\b|thermomix|bang ?& ?olufsen|sonos"),
     ("herramientas", "🛠️ Herramienta profesional", r"\bhilti\b|festool|\bmakita\b|dewalt|milwaukee|bosch professional"),
     ("bicis", "🚲 Bici de gama", r"brompton|specialized|\btrek\b|cannondale|\bcube\b|\borbea\b|\bpinarello\b|"
                                 r"bicicletas? el[eé]ctricas?|\be-?bike"),
@@ -29,7 +29,7 @@ _CAT = [(k, e, re.compile(r, re.I)) for k, e, r in CATEGORIAS]
 # Basura: aunque encaje una palabra, no interesa
 BASURA = re.compile(r"participaci|\bacciones\b|derechos? de cr[eé]dito|\bcr[eé]ditos?\b|fondo de comercio|"
                     r"marcas? comercial|nombre comercial|\bcuota\b|chatarra|desguace|averiad|siniestrad|"
-                    r"\bpiezas?\b|despiece|sin documentaci|para recambios", re.I)
+                    r"\bpiezas?\b|despiece|sin documentaci|para recambios|\bfundas?\b|carcasas?|protector(es)? de pantalla", re.I)
 
 
 def categoria(texto, tipo):

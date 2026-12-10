@@ -1,12 +1,43 @@
 {
-  "proyecto": "radar-chollos",
-  "descripcion": "Bot de Telegram que vigila las subastas públicas del BOE (vehículos y otros bienes muebles, toda España) y avisa de cosas que se revenden bien con puja ≤ 1.000 € y de cualquier Tesla.",
-  "funciones": [
-    {"nombre": "Lectura del BOE", "donde": "radar/boe.py", "que_debe_pasar": "listado() devuelve las subastas abiertas (EJ) y por abrir (PU) de vehículos (V) y bienes muebles (M); detalle() devuelve datos generales y un dict por lote", "pruebas": "tests/test_radar.py::Listado, Ficha"},
-    {"nombre": "Filtro de chollos", "donde": "radar/filtros.py", "que_debe_pasar": "solo Tesla en vehículos; en muebles, categorías de reventa (Apple, relojes, oro, electrónica, herramientas, bicis, instrumentos) con puja mínima ≤ PUJA_MAX y sin basura (participaciones, créditos, piezas, averiados). 🔥 si puja ≤ 25 % del valor", "pruebas": "tests/test_radar.py::Filtros"},
-    {"nombre": "Avisos y recordatorios", "donde": "radar/main.py", "que_debe_pasar": "un aviso por lote y una sola vez; recordatorio si cierra en < 24 h; limpia del estado lo cerrado", "pruebas": "tests/test_radar.py::Flujo"},
-    {"nombre": "Bot de Telegram", "donde": "radar/telegram.py", "que_debe_pasar": "/start apunta y manda los chollos aún abiertos, /stop borra, /estado responde", "pruebas": "tests/test_radar.py::Telegram"},
-    {"nombre": "Ejecución programada", "donde": ".github/workflows/radar.yml", "que_debe_pasar": "cada 3 h de 7 a 22 h (hora peninsular aprox.) ejecuta las pruebas, luego el radar, y guarda estado/estado.json en el repo", "pruebas": "scripts/comprobar.sh (prueba real sin enviar)"}
-  ],
-  "pendiente": ["Escrapalia: el entorno de Claude bloqueó leer su API interna; añadir como radar/escrapalia.py si se decide"]
+ "proyecto": "radar-chollos",
+ "descripcion": "Bot de Telegram que vigila las subastas públicas del BOE y las liquidaciones de Escrapalia (vehículos y otros bienes muebles, toda España) y avisa de cosas que se revenden bien con puja ≤ 1.000 € y de cualquier Tesla.",
+ "funciones": [
+  {
+   "nombre": "Lectura del BOE",
+   "donde": "radar/boe.py",
+   "que_debe_pasar": "listado() devuelve las subastas abiertas (EJ) y por abrir (PU) de vehículos (V) y bienes muebles (M); detalle() devuelve datos generales y un dict por lote",
+   "pruebas": "tests/test_radar.py::Listado, Ficha"
+  },
+  {
+   "nombre": "Lectura de Escrapalia",
+   "donde": "radar/escrapalia.py",
+   "que_debe_pasar": "lee todos los lotes abiertos de api.escrapalia.com (paginando con skip), aplica los mismos filtros, y agrupa en un solo mensaje los lotes buenos de un mismo evento (≥4)",
+   "pruebas": "tests/test_radar.py::Escrapalia"
+  },
+  {
+   "nombre": "Filtro de chollos",
+   "donde": "radar/filtros.py",
+   "que_debe_pasar": "solo Tesla en vehículos; en muebles, categorías de reventa (Apple, relojes, oro, electrónica, herramientas, bicis, instrumentos) con puja mínima ≤ PUJA_MAX y sin basura (participaciones, créditos, piezas, averiados). 🔥 si puja ≤ 25 % del valor",
+   "pruebas": "tests/test_radar.py::Filtros"
+  },
+  {
+   "nombre": "Avisos y recordatorios",
+   "donde": "radar/main.py",
+   "que_debe_pasar": "un aviso por lote y una sola vez; recordatorio si cierra en < 24 h; limpia del estado lo cerrado",
+   "pruebas": "tests/test_radar.py::Flujo"
+  },
+  {
+   "nombre": "Bot de Telegram",
+   "donde": "radar/telegram.py",
+   "que_debe_pasar": "/start apunta y manda los chollos aún abiertos, /stop borra, /estado responde",
+   "pruebas": "tests/test_radar.py::Telegram"
+  },
+  {
+   "nombre": "Ejecución programada",
+   "donde": ".github/workflows/radar.yml",
+   "que_debe_pasar": "cada 3 h de 7 a 22 h (hora peninsular aprox.) ejecuta las pruebas, luego el radar, y guarda estado/estado.json en el repo",
+   "pruebas": "scripts/comprobar.sh (prueba real sin enviar)"
+  }
+ ],
+ "pendiente": []
 }

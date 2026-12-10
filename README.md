@@ -1,6 +1,6 @@
 # Radar Chollos
 
-Bot de Telegram que vigila el **Portal de Subastas del BOE** (juzgados, concursos de acreedores, Hacienda, Seguridad Social) en toda España y avisa de:
+Bot de Telegram que vigila el **Portal de Subastas del BOE** (juzgados, concursos de acreedores, Hacienda, Seguridad Social) y las liquidaciones de empresas de **Escrapalia**, en toda España, y avisa de:
 
 - **Tesla**, a cualquier precio (de coches, solo Tesla).
 - Cosas que se revenden bien con **puja mínima ≤ 1.000 €**: Apple, relojes de marca, oro, electrónica, herramientas profesionales, bicis de gama e instrumentos.

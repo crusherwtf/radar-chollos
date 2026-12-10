@@ -7,7 +7,7 @@ import urllib.error
 import urllib.request
 
 BIENVENIDA = ("✅ Conectado al <b>Radar Chollos</b>. Te aviso de subastas públicas del BOE (juzgados, concursos de "
-              "acreedores, Hacienda, Seguridad Social) de toda España con cosas que se revenden bien: Apple, relojes de "
+              "acreedores, Hacienda, Seguridad Social) y de liquidaciones de empresas en Escrapalia, de toda España, con cosas que se revenden bien: Apple, relojes de "
               "marca, oro, electrónica, herramientas, bicis… con puja de salida ≤ 1.000 €, y de cualquier <b>Tesla</b>. "
               "/stop para dejar de recibir avisos, /estado para comprobar que funciono.")
 

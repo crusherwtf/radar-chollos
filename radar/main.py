@@ -13,6 +13,7 @@ import time
 import urllib.parse
 
 from . import boe
+from . import escrapalia
 from . import filtros as F
 from .telegram import Bot
 
@@ -161,8 +162,9 @@ def main():
             bot.a_todos(estado, t)
 
     n = revisar(estado, enviar)
+    ne = escrapalia.revisar(estado, enviar)
     recordatorios(estado, enviar)
-    print(f"[radar] avisos nuevos: {n} · suscriptores: {len(estado.get('subs', []))}")
+    print(f"[radar] avisos nuevos BOE: {n} · lotes Escrapalia: {ne} · suscriptores: {len(estado.get('subs', []))}")
     if not prueba:
         guardar(estado)
 
