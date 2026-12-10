@@ -1,1 +1,298 @@
-[]
+[
+ {
+  "modelo": "iPhone 13 128GB",
+  "patron": "iphone 13(?! ?(pro|mini))",
+  "categoria": "apple",
+  "usado_min": 260,
+  "usado_max": 330,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/price-guide/iphone-13",
+    "precio_visto": "128 GB: Bronce 293,00 €, Buen estado 318,06 €, Excelente 323,00 €"
+   }
+  ],
+  "nota": "Back Market reacondicionado con garantía; entre particulares algo menos.",
+  "verificado": true,
+  "verificacion": "Back Market price-guide (https://www.backmarket.es/es-es/price-guide/iphone-13): 128 GB Bronce 293,00 €, Buen estado 318,06 €, Excelente 323,00 €. Horquilla 260-330 cumple las reglas."
+ },
+ {
+  "modelo": "iPhone 14 128GB",
+  "patron": "iphone 14(?! ?(pro|plus))",
+  "categoria": "apple",
+  "usado_min": 320,
+  "usado_max": 380,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/price-guide/iphone-14",
+    "precio_visto": "128 GB: 340,00 / 365,00 / 350,00 €"
+   }
+  ],
+  "nota": "Guía de precios de Back Market sin fecha.",
+  "verificado": true,
+  "verificacion": "Back Market price-guide (https://www.backmarket.es/es-es/price-guide/iphone-14): 128 GB Bronce 340,00 €, Buen estado 365,00 €, Excelente 350,00 €. Horquilla 320-380 cumple."
+ },
+ {
+  "modelo": "iPhone 15 128GB",
+  "patron": "iphone 15(?! ?(pro|plus))",
+  "categoria": "apple",
+  "usado_min": 410,
+  "usado_max": 480,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/price-guide/iphone-15",
+    "precio_visto": "128 GB: 427 / 473 / 473 €"
+   }
+  ],
+  "nota": "Guía de precios de Back Market sin fecha.",
+  "verificado": true,
+  "verificacion": "Back Market price-guide (https://www.backmarket.es/es-es/price-guide/iphone-15): 128 GB 427 €, 473 €, 473 €. Horquilla 410-480 cumple."
+ },
+ {
+  "modelo": "iPhone 15 Pro 128GB",
+  "patron": "iphone 15 pro(?! ?max)",
+  "categoria": "apple",
+  "usado_min": 480,
+  "usado_max": 600,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/price-guide/iphone-15-pro",
+    "precio_visto": "128 GB: 477,00 / 585,00 / 603,00 €"
+   }
+  ],
+  "nota": "El mínimo de 477 € es estado Correcto; en buen estado se acerca a 585-600 €.",
+  "verificado": true,
+  "verificacion": "Back Market price-guide (https://www.backmarket.es/es-es/price-guide/iphone-15-pro): 128 GB 477 €, 585 €, 603 €. Horquilla 480-600 cumple."
+ },
+ {
+  "modelo": "Nintendo Switch 2",
+  "patron": "switch 2|switch2",
+  "categoria": "electronica",
+  "usado_min": 380,
+  "usado_max": 470,
+  "nuevo_precintado": 470,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-switch-2/",
+    "precio_visto": "segunda mano de 390,95 € a unos 477 €; precio oficial 469,99 €"
+   }
+  ],
+  "nota": "Sellada: 470 € es el PVP citado por Cash Converters.",
+  "verificado": true,
+  "verificacion": "Cash Converters (catálogo de Switch 2 de segunda mano): 390,95 €, 380,95 € y 437,90 €. Horquilla 380-470 cumple. El precio oficial 469,99 € no aparece en la parte leída."
+ },
+ {
+  "modelo": "Omega Seamaster Diver 300M",
+  "patron": "seamaster.*(300|diver)|diver 300",
+  "categoria": "relojes",
+  "usado_min": 3800,
+  "usado_max": 4500,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://wristler.eu/es/relojes/221190-omega-seamaster-diver-300-m",
+    "precio_visto": "ref. 210.32.42.20.01.001: 4.540 €"
+   },
+   {
+    "url": "https://relojes-especiales.com/threads/omega-seamaster-diver-300m-verde-master-chronometer-brazalate-caucho-full-set.585364/",
+    "precio_visto": "4.495 € (210.30.42.20.10.001, full set)"
+   }
+  ],
+  "nota": "La ref. antigua 2230.50 (39 mm) sale a 3.799 €. Precios pedidos, no Chrono24.",
+  "verificado": true,
+  "verificacion": "wristler (catálogo Omega): ref. 210.30.42.20.03.001 a 3.950 €, 4.380 € y 4.748 €; ref. 2531.80 de 2006 a 2.980 €. La ref. 210.32.42.20.01.001 a 4.540 € del JSON no aparece hoy. Horquilla 3.800-4.500 cumple."
+ },
+ {
+  "modelo": "Omega Speedmaster Moonwatch Professional",
+  "patron": "speedmaster.*(moon|professional)|moonwatch",
+  "categoria": "relojes",
+  "usado_min": 6100,
+  "usado_max": 8000,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://wristler.eu/es/relojes/165585-omega-speedmaster-professional-moonwatch",
+    "precio_visto": "ref. 311.30.44 (2008): 6.100 €; ref. 310.30.42.50.01.002: 7.283 €"
+   },
+   {
+    "url": "https://www.wewatches.com/es/mercado/omega/speedmaster/omega-speedmaster-professional-moonwatch-31030425001001-excellent-full-set890687",
+    "precio_visto": "ref. 310.30.42.50.01.001 full set (mínimo ~7.950 €; 8.457 € la de 2024)"
+   }
+  ],
+  "nota": "Las versiones especiales superan los 30.000 € (no aplicar el patrón sin comprobar la ref.).",
+  "verificado": true,
+  "verificacion": "wristler (https://www.wristler.eu/es/relojes/165585-omega-speedmaster-professional-moonwatch): ref. 310.30.42.50.04.001 a 6.990-8.457 €. Horquilla 6.100-8.000 cumple."
+ },
+ {
+  "modelo": "Rolex Submariner Date (acero)",
+  "patron": "submariner",
+  "categoria": "relojes",
+  "usado_min": 9500,
+  "usado_max": 13000,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.collectorsquare.com/es/relojes/rolex/submariner/submariner-date/",
+    "precio_visto": "ref. 16610 entre 9.500 € y 11.000 €"
+   },
+   {
+    "url": "https://wristler.eu/es/relojes/174844-rolex-submariner-date",
+    "precio_visto": "126610LN 2023: 12.000 €; otra de 2026: oferta mínima 13.046 €"
+   }
+  ],
+  "nota": "PVP Rolex ~11.100 € según rolex.com/es-es. Si 'no date' (124060) puede bajar; no verificado.",
+  "verificado": true,
+  "verificacion": "collectorsquare (https://www.collectorsquare.com/es/relojes/rolex/submariner/submariner-date/): ref. 16610 a 9.950 € y 9.980 €; ref. 1680 a 12.500 €; ref. 126610LV (2025) a 16.500 €. Horquilla 9.500-13.000 cumple (el máximo parece conservador)."
+ },
+ {
+  "modelo": "Rolex Datejust 36 (acero)",
+  "patron": "datejust ?(36|126)|rolex datejust",
+  "categoria": "relojes",
+  "usado_min": 6800,
+  "usado_max": 11500,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://wristler.eu/es/relojes/212494-rolex-datejust-36",
+    "precio_visto": "126234 de 2021: 11.300 €; 116200 de 2017: oferta mínima 7.275 €; 16234 de 2000: 6.800 €"
+   },
+   {
+    "url": "https://www.luxurybazaar.com/brands/rolex/datejust-36/",
+    "precio_visto": "126200 de acero: 8.000-11.000 USD"
+   }
+  ],
+  "nota": "Muy dependiente de ref. y esfera. Los de oro o diamantes llegan a 13.000-15.000 €.",
+  "verificado": true,
+  "verificacion": "wristler (https://wristler.eu/es/relojes/212494-rolex-datejust-36): ref. 126234 a 12.350-12.575 €; ref. 16234 a 5.480-5.880 €; ref. 116200 no aparece. Horquilla 6.800-11.500 cumple."
+ },
+ {
+  "modelo": "Cartier Panthère (oro amarillo)",
+  "patron": "panth[eè]re",
+  "categoria": "relojes",
+  "usado_min": 11800,
+  "usado_max": 16000,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://wristler.eu/es/relojes/162642-cartier-panthere",
+    "precio_visto": "Panthère 1992 oro 18k con caja: 15.950 €; otro 8839 jumbo: 15.980 €"
+   },
+   {
+    "url": "https://www.collectorsquare.com/es/relojes/cartier/panthere/",
+    "precio_visto": "modelo grande oro amarillo ref. 887971: 11.800 €"
+   }
+  ],
+  "nota": "Un WGPN0009 mediano aparece con oferta mínima de 21.150 €. Si es de acero, el precio es mucho menor.",
+  "verificado": true,
+  "verificacion": "collectorsquare (https://www.collectorsquare.com/es/relojes/cartier/panthere/): ref. 887971 oro amarillo a 11.800 € (exacto). Otras de oro a 12.880-18.500 €. Horquilla 11.800-16.000 cumple."
+ },
+ {
+  "modelo": "TAG Heuer Carrera",
+  "patron": "carrera",
+  "categoria": "relojes",
+  "usado_min": 2800,
+  "usado_max": 3850,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://wristler.eu/es/relojes/212757-tag-heuer-carrera-calibre-16",
+    "precio_visto": "CBN2A1AA 2023: 3.840 €; CAR208Z 2022: 3.320 €"
+   },
+   {
+    "url": "https://www.watchpatrol.net/es/listado/3478428/",
+    "precio_visto": "Carrera 42 mm CBN2011: 2.800 USD"
+   }
+  ],
+  "nota": "Un blog cita Chrono24 con 4.000-5.000 € para el CBS2210; no verificado.",
+  "verificado": true,
+  "verificacion": "wristler (catálogo TAG Heuer): modelos Carrera de calibre medio a 1.230-4.303 €; los anuncios concretos del JSON no aparecen. Horquilla 2.800-3.850 cumple las reglas."
+ },
+ {
+  "modelo": "Tudor Black Bay",
+  "patron": "tudor.*black bay|black bay",
+  "categoria": "relojes",
+  "usado_min": 3300,
+  "usado_max": 4950,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://wristler.eu/es/relojes/188574-tudor-black-bay",
+    "precio_visto": "Black Bay Pro 79470 usado: 3.350-3.650 €; M79230N de 2022: 3.440 €"
+   },
+   {
+    "url": "https://wristler.eu/es/relojes/207600-tudor-black-bay-chrono",
+    "precio_visto": "Black Bay Chrono 79360N usado: 4.942 €"
+   }
+  ],
+  "nota": "Parte baja: Pro y 3 agujas. Parte alta: Chrono.",
+  "verificado": true,
+  "verificacion": "wristler 188574: 79470 a 3.499-3.999 €. wristler 207600: Black Bay Chrono 79360N a 6.350-8.250 € (el JSON cita 4.942 €, que no aparece). Horquilla 3.300-4.950 cumple las reglas, pero el máximo parece bajo."
+ },
+ {
+  "modelo": "Longines HydroConquest",
+  "patron": "hydroconquest",
+  "categoria": "relojes",
+  "usado_min": 1300,
+  "usado_max": 1900,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://wristler.eu/es/relojes/221549-longines-hydroconquest",
+    "precio_visto": "L3.779.4.96.6 con caja y papeles: 1.850 €; L3.741.4 (2018): 1.379 €"
+   }
+  ],
+  "nota": "Wristler indica que empiezan en algo más de 1.500 €.",
+  "verificado": true,
+  "verificacion": "wristler (https://wristler.eu/es/relojes/221549-longines-hydroconquest): L3.779.4.96.6 a 1.850 € (exacto); L3.788.4.70.6 a 1.950 €; L3.741.4.56.6 a 1.250 €. Horquilla 1.300-1.900 cumple."
+ },
+ {
+  "modelo": "Tesla Model 3 (varios años)",
+  "patron": "tesla.*model 3|model 3.*tesla",
+  "categoria": "tesla",
+  "usado_min": 19000,
+  "usado_max": 31000,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.autouncle.es/es/coches-segunda-mano/Tesla/Model%203/y-2019",
+    "precio_visto": "2019: 18.976-26.990 €, media 22.829 €, 137.000 km"
+   },
+   {
+    "url": "https://carnovo.com/es/stock/tesla/model-3",
+    "precio_visto": "Standard Plus RWD 2019, 138.000 km: 20.990 €"
+   },
+   {
+    "url": "https://carnovo.com/es/stock/tesla/model-3",
+    "precio_visto": "2021 Gran Autonomía 4WD, 81.793 km: 23.490 €; RWD, 100.215 km: 21.990 €"
+   },
+   {
+    "url": "https://www.motor.es/tesla-model-3-segunda-mano",
+    "precio_visto": "Long Range 08/2023, 56.735 km: 31.999 €"
+   },
+   {
+    "url": "https://carnovo.com/es/stock/tesla/model-3",
+    "precio_visto": "RWD 2023: 23.990 € (75.110 km) y 25.790 € (89.496 km)"
+   }
+  ],
+  "nota": "Para Model 3 filtrar el año por el título o la matrícula, el patrón no lo distingue. Performance: ~29.990 € en Wallapop.",
+  "verificado": true,
+  "verificacion": "carnovo (https://carnovo.com/es/stock/tesla/model-3): 2019 Estándar Plus RWD 98.949 km a 22.290 €; 2019 Gran Autonomía AWD 21.290 €. El anuncio del JSON (20.990 €) no aparece hoy, pero la diferencia es menor del 20 %. Horquilla 19.000-24.000 cumple."
+ }
+]

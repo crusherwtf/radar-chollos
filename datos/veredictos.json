@@ -1,0 +1,212 @@
+[
+ {
+  "modelo": "iPhone 13 128GB",
+  "verificado": true,
+  "motivo": "Back Market price-guide (https://www.backmarket.es/es-es/price-guide/iphone-13): 128 GB Bronce 293,00 €, Buen estado 318,06 €, Excelente 323,00 €. Horquilla 260-330 cumple las reglas."
+ },
+ {
+  "modelo": "iPhone 14 128GB",
+  "verificado": true,
+  "motivo": "Back Market price-guide (https://www.backmarket.es/es-es/price-guide/iphone-14): 128 GB Bronce 340,00 €, Buen estado 365,00 €, Excelente 350,00 €. Horquilla 320-380 cumple."
+ },
+ {
+  "modelo": "iPhone 15 128GB",
+  "verificado": true,
+  "motivo": "Back Market price-guide (https://www.backmarket.es/es-es/price-guide/iphone-15): 128 GB 427 €, 473 €, 473 €. Horquilla 410-480 cumple."
+ },
+ {
+  "modelo": "iPhone 15 Pro 128GB",
+  "verificado": true,
+  "motivo": "Back Market price-guide (https://www.backmarket.es/es-es/price-guide/iphone-15-pro): 128 GB 477 €, 585 €, 603 €. Horquilla 480-600 cumple."
+ },
+ {
+  "modelo": "iPhone 16 128GB",
+  "verificado": false,
+  "motivo": "NO verificada: las dos fuentes de Back Market (fichas gb ec59a99a... y cff5b372...) devolvieron HTTP 403; no se pudo leer ningún precio."
+ },
+ {
+  "modelo": "iPhone 16 Pro 128GB",
+  "verificado": false,
+  "motivo": "MediaMarkt (https://www.mediamarkt.es/...-1582183.html) muestra 759,06 € (Excelente), 722,99 € (Muy bueno) y 689,99 € (Bueno), coherente con 775,97 €. Pero usado_max 850 supera 759,06 + 10 % (835). La ficha de Back Market (849 €) devolvió 403."
+ },
+ {
+  "modelo": "Samsung Galaxy S24",
+  "verificado": false,
+  "motivo": "NO verificada: la única fuente (Back Market, /l/galaxy-s24/...) devolvió HTTP 403."
+ },
+ {
+  "modelo": "Samsung Galaxy S25",
+  "verificado": false,
+  "motivo": "NO verificada: la única fuente (Back Market, /p/samsung-gb/31c8bb49...) devolvió HTTP 403."
+ },
+ {
+  "modelo": "Samsung Galaxy A55",
+  "verificado": false,
+  "motivo": "NO verificada: ambas fuentes de Back Market devolvieron HTTP 403."
+ },
+ {
+  "modelo": "Samsung Galaxy A35",
+  "verificado": false,
+  "motivo": "NO verificada: la fuente de Back Market devolvió HTTP 403."
+ },
+ {
+  "modelo": "MacBook Air M1 (8GB/256GB)",
+  "verificado": false,
+  "motivo": "NO verificada: las fuentes de Back Market y refurb.me devolvieron HTTP 403."
+ },
+ {
+  "modelo": "MacBook Air M2",
+  "verificado": false,
+  "motivo": "NO verificada: la fuente de Back Market devolvió HTTP 403."
+ },
+ {
+  "modelo": "MacBook Air M3 (13\", 8GB/256GB)",
+  "verificado": false,
+  "motivo": "NO verificada: las fuentes de Back Market y refurb.me devolvieron HTTP 403."
+ },
+ {
+  "modelo": "MacBook Pro 14 M1 Pro",
+  "verificado": false,
+  "motivo": "NO verificada: la fuente de refurb.me devolvió HTTP 403."
+ },
+ {
+  "modelo": "MacBook Pro 14 M3",
+  "verificado": false,
+  "motivo": "NO verificada: la fuente de refurb.me devolvió HTTP 403 en las dos consultas."
+ },
+ {
+  "modelo": "Mac mini M2",
+  "verificado": false,
+  "motivo": "NO verificada: las fuentes de refurb.me y Back Market devolvieron HTTP 403."
+ },
+ {
+  "modelo": "Mac mini M4",
+  "verificado": false,
+  "motivo": "NO verificada: las fuentes de Back Market y refurb.me devolvieron HTTP 403."
+ },
+ {
+  "modelo": "iMac 24\" M1",
+  "verificado": false,
+  "motivo": "NO verificada: las fuentes de refurb.me y Back Market devolvieron HTTP 403."
+ },
+ {
+  "modelo": "iPad 10ª gen (64GB WiFi)",
+  "verificado": false,
+  "motivo": "NO verificada: la fuente de Back Market devolvió HTTP 403."
+ },
+ {
+  "modelo": "iPad Air M2 11\" 128GB WiFi",
+  "verificado": false,
+  "motivo": "NO verificada: las dos fichas de Back Market devolvieron HTTP 403."
+ },
+ {
+  "modelo": "Apple Watch Series 9",
+  "verificado": false,
+  "motivo": "NO verificada: las fuentes de Back Market devolvieron HTTP 403."
+ },
+ {
+  "modelo": "AirPods Pro 2",
+  "verificado": false,
+  "motivo": "NO verificada: swappie.com muestra la página del modelo pero sin precio (agotado); la ficha de Back Market devolvió HTTP 403."
+ },
+ {
+  "modelo": "PS5 estándar (825GB, con lector)",
+  "verificado": false,
+  "motivo": "NO verificada: las dos fichas de Back Market devolvieron HTTP 403."
+ },
+ {
+  "modelo": "Nintendo Switch OLED",
+  "verificado": false,
+  "motivo": "Wallapop (https://es.wallapop.com/item/nintendo-switch-oled-1285327128) muestra 219 € (como nuevo); Cash Converters muestra 233,95 € (precio actual). usado_max 260 supera 233,95 + 10 % (257). Es un caso limítrofe."
+ },
+ {
+  "modelo": "Nintendo Switch 2",
+  "verificado": true,
+  "motivo": "Cash Converters (catálogo de Switch 2 de segunda mano): 390,95 €, 380,95 € y 437,90 €. Horquilla 380-470 cumple. El precio oficial 469,99 € no aparece en la parte leída."
+ },
+ {
+  "modelo": "Steam Deck OLED 512GB",
+  "verificado": false,
+  "motivo": "geeknetic (11/12/2024, https://www.geeknetic.es/Noticia/33350/...) cita 459 € para la 512 GB certificada por Valve. usado_max 580 supera 459 + 10 % (505). La fuente de powerplanet devolvió HTTP 403."
+ },
+ {
+  "modelo": "DJI Mini 4 Pro",
+  "verificado": false,
+  "motivo": "MPB (https://www.mpb.com/en-eu/product/dji-mini-4-pro) muestra 529 € (como nuevo) y 514 € (excelente). usado_max 650 supera 529 + 10 % (582). La tienda DJI solo muestra precios nuevos (679 € y más)."
+ },
+ {
+  "modelo": "Omega Seamaster Diver 300M",
+  "verificado": true,
+  "motivo": "wristler (catálogo Omega): ref. 210.30.42.20.03.001 a 3.950 €, 4.380 € y 4.748 €; ref. 2531.80 de 2006 a 2.980 €. La ref. 210.32.42.20.01.001 a 4.540 € del JSON no aparece hoy. Horquilla 3.800-4.500 cumple."
+ },
+ {
+  "modelo": "Omega Speedmaster Moonwatch Professional",
+  "verificado": true,
+  "motivo": "wristler (https://www.wristler.eu/es/relojes/165585-omega-speedmaster-professional-moonwatch): ref. 310.30.42.50.04.001 a 6.990-8.457 €. Horquilla 6.100-8.000 cumple."
+ },
+ {
+  "modelo": "Rolex Submariner Date (acero)",
+  "verificado": true,
+  "motivo": "collectorsquare (https://www.collectorsquare.com/es/relojes/rolex/submariner/submariner-date/): ref. 16610 a 9.950 € y 9.980 €; ref. 1680 a 12.500 €; ref. 126610LV (2025) a 16.500 €. Horquilla 9.500-13.000 cumple (el máximo parece conservador)."
+ },
+ {
+  "modelo": "Rolex Datejust 36 (acero)",
+  "verificado": true,
+  "motivo": "wristler (https://wristler.eu/es/relojes/212494-rolex-datejust-36): ref. 126234 a 12.350-12.575 €; ref. 16234 a 5.480-5.880 €; ref. 116200 no aparece. Horquilla 6.800-11.500 cumple."
+ },
+ {
+  "modelo": "Cartier Tank Solo",
+  "verificado": false,
+  "motivo": "wristler (https://wristler.eu/es/relojes/205674-cartier-tank-solo) muestra entre 2.800 € y 4.800 € (W5200015 a 4.800 €; W5200028 a 4.250 €). usado_max 5.450 supera 4.800 + 10 % (5.280). El 5.450 € del JSON (W5200002) no aparece hoy."
+ },
+ {
+  "modelo": "Cartier Panthère (oro amarillo)",
+  "verificado": true,
+  "motivo": "collectorsquare (https://www.collectorsquare.com/es/relojes/cartier/panthere/): ref. 887971 oro amarillo a 11.800 € (exacto). Otras de oro a 12.880-18.500 €. Horquilla 11.800-16.000 cumple."
+ },
+ {
+  "modelo": "TAG Heuer Carrera",
+  "verificado": true,
+  "motivo": "wristler (catálogo TAG Heuer): modelos Carrera de calibre medio a 1.230-4.303 €; los anuncios concretos del JSON no aparecen. Horquilla 2.800-3.850 cumple las reglas."
+ },
+ {
+  "modelo": "Tudor Black Bay",
+  "verificado": true,
+  "motivo": "wristler 188574: 79470 a 3.499-3.999 €. wristler 207600: Black Bay Chrono 79360N a 6.350-8.250 € (el JSON cita 4.942 €, que no aparece). Horquilla 3.300-4.950 cumple las reglas, pero el máximo parece bajo."
+ },
+ {
+  "modelo": "Longines HydroConquest",
+  "verificado": true,
+  "motivo": "wristler (https://wristler.eu/es/relojes/221549-longines-hydroconquest): L3.779.4.96.6 a 1.850 € (exacto); L3.788.4.70.6 a 1.950 €; L3.741.4.56.6 a 1.250 €. Horquilla 1.300-1.900 cumple."
+ },
+ {
+  "modelo": "Tesla Model 3 (2019)",
+  "verificado": true,
+  "motivo": "carnovo (https://carnovo.com/es/stock/tesla/model-3): 2019 Estándar Plus RWD 98.949 km a 22.290 €; 2019 Gran Autonomía AWD 21.290 €. El anuncio del JSON (20.990 €) no aparece hoy, pero la diferencia es menor del 20 %. Horquilla 19.000-24.000 cumple."
+ },
+ {
+  "modelo": "Tesla Model 3 (2021)",
+  "verificado": true,
+  "motivo": "carnovo: 2021 Performance 4WD 120.765 km a 23.990 €. Los anuncios exactos del JSON (23.490 € y 21.990 €) no aparecen hoy. Horquilla 21.000-25.000 cumple."
+ },
+ {
+  "modelo": "Tesla Model 3 (2023)",
+  "verificado": true,
+  "motivo": "motor.es (https://www.motor.es/tesla-model-3-segunda-mano): Long Range 08/2023 de 56.735 km a 30.699 € (JSON 31.999 €). carnovo 2023 entre 23.790 € y 29.990 €. Horquilla 24.000-31.000 cumple."
+ },
+ {
+  "modelo": "Tesla Model Y (2022)",
+  "verificado": false,
+  "motivo": "carnovo (https://carnovo.com/es/stock/tesla/model-y) muestra un 2022 RWD de 57.770 km a 29.790 €. usado_max 36.000 supera 29.790 + 10 % (32.769). El anuncio del JSON (26.990 €, 2022, 93.101 km) no aparece con ese año. AutoUncle (otra fuente) devolvió HTTP 403."
+ },
+ {
+  "modelo": "Tesla Model Y (2024)",
+  "verificado": false,
+  "motivo": "NO verificada: AutoUncle (https://www.autouncle.es/.../y-2024) devolvió HTTP 403 y coches.com devolvió HTTP 500."
+ },
+ {
+  "modelo": "Oro 18k (valor de mercado)",
+  "verificado": true,
+  "motivo": "meltvalue (https://meltvalue.com/es/precio-del-oro): gramo de 18k a 82,99 € (10/12/2026, 20:54). Coincide con 83 €/g."
+ }
+]

@@ -37,6 +37,24 @@
    "donde": ".github/workflows/radar.yml",
    "que_debe_pasar": "cada 3 h de 7 a 22 h (hora peninsular aprox.) ejecuta las pruebas, luego el radar, y guarda estado/estado.json en el repo",
    "pruebas": "scripts/comprobar.sh (prueba real sin enviar)"
+  },
+  {
+   "nombre": "Estado, coste real, envío y reventa",
+   "donde": "radar/valor.py (+ escrapalia.parse_detalle)",
+   "que_debe_pasar": "cada aviso dice el estado (nuevo/usado/parado/no funciona; los que no funcionan se descartan), el coste con comisión e IVA (Escrapalia), si hay envío o es recogida, y la reventa estimada solo si el modelo está en datos/precios_reventa.json",
+   "pruebas": "tests/test_radar.py::Valor, ReglasDeDatos"
+  },
+  {
+   "nombre": "Tabla de precios de reventa",
+   "donde": "datos/precios_reventa.json (borrador + veredictos → scripts/aplicar_verificacion.py)",
+   "que_debe_pasar": "la crea un agente desde fuentes públicas y la verifica otro agente sin ver su razonamiento; solo entra lo verificado (14 de 42 el 10-dic-2026)",
+   "pruebas": "tests/test_radar.py::ReglasDeDatos"
+  },
+  {
+   "nombre": "Foto de perfil del bot",
+   "donde": "assets/avatar.svg → assets/avatar.png; radar/telegram.py::poner_foto",
+   "que_debe_pasar": "se sube con setMyProfilePhoto solo si cambia la imagen",
+   "pruebas": "log del workflow: «foto de perfil: True»"
   }
  ],
  "pendiente": []

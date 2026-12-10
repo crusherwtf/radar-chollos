@@ -238,3 +238,19 @@ class Valor(unittest.TestCase):
             self.assertEqual(V.linea_reventa("iPhone 15", 1, None, 100), "")
         finally:
             V._cache = None
+
+
+class ReglasDeDatos(unittest.TestCase):
+    """Regla del proyecto: ningún precio de reventa sin fuente y sin verificación de un segundo agente."""
+
+    def test_tabla_reventa(self):
+        import re
+        ruta = os.path.join(os.path.dirname(D), "..", "datos", "precios_reventa.json")
+        with open(ruta, encoding="utf-8") as f:
+            filas = json.load(f)
+        for e in filas:
+            self.assertTrue(e.get("verificado"), e["modelo"])
+            self.assertTrue(e.get("fuentes") and all(x.get("url", "").startswith("http") for x in e["fuentes"]),
+                            e["modelo"])
+            self.assertLessEqual(e["usado_min"], e["usado_max"], e["modelo"])
+            re.compile(e["patron"])

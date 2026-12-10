@@ -1,0 +1,790 @@
+[
+ {
+  "modelo": "iPhone 13 128GB",
+  "patron": "iphone 13(?! ?(pro|mini))",
+  "categoria": "apple",
+  "usado_min": 260,
+  "usado_max": 330,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/price-guide/iphone-13",
+    "precio_visto": "128 GB: Bronce 293,00 €, Buen estado 318,06 €, Excelente 323,00 €"
+   }
+  ],
+  "nota": "Back Market reacondicionado con garantía; entre particulares algo menos."
+ },
+ {
+  "modelo": "iPhone 14 128GB",
+  "patron": "iphone 14(?! ?(pro|plus))",
+  "categoria": "apple",
+  "usado_min": 320,
+  "usado_max": 380,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/price-guide/iphone-14",
+    "precio_visto": "128 GB: 340,00 / 365,00 / 350,00 €"
+   }
+  ],
+  "nota": "Guía de precios de Back Market sin fecha."
+ },
+ {
+  "modelo": "iPhone 15 128GB",
+  "patron": "iphone 15(?! ?(pro|plus))",
+  "categoria": "apple",
+  "usado_min": 410,
+  "usado_max": 480,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/price-guide/iphone-15",
+    "precio_visto": "128 GB: 427 / 473 / 473 €"
+   }
+  ],
+  "nota": "Guía de precios de Back Market sin fecha."
+ },
+ {
+  "modelo": "iPhone 15 Pro 128GB",
+  "patron": "iphone 15 pro(?! ?max)",
+  "categoria": "apple",
+  "usado_min": 480,
+  "usado_max": 600,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/price-guide/iphone-15-pro",
+    "precio_visto": "128 GB: 477,00 / 585,00 / 603,00 €"
+   }
+  ],
+  "nota": "El mínimo de 477 € es estado Correcto; en buen estado se acerca a 585-600 €."
+ },
+ {
+  "modelo": "iPhone 16 128GB",
+  "patron": "iphone 16(?! ?(pro|plus|e))",
+  "categoria": "apple",
+  "usado_min": 560,
+  "usado_max": 660,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/p/gb/ec59a99a-dd17-468a-b5aa-fbbddd1c87b5",
+    "precio_visto": "128 GB blanco: 617,00 €"
+   },
+   {
+    "url": "https://www.backmarket.es/es-es/p/gb/cff5b372-be5c-4438-ba08-e44eddc96b9c",
+    "precio_visto": "128 GB azul ultramar eSIM: 577,00 € (otros listados 588 €, 646 €, 659 €)"
+   }
+  ],
+  "nota": "Capturas de fichas de Back Market de fechas distintas."
+ },
+ {
+  "modelo": "iPhone 16 Pro 128GB",
+  "patron": "iphone 16 pro(?! ?max)",
+  "categoria": "apple",
+  "usado_min": 700,
+  "usado_max": 850,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/p/go/22115b9f-ddf3-44ab-8a3c-ac8581d0edae",
+    "precio_visto": "128 GB titanio natural eSIM: 714,00 €; negro 703,00 €; SIM dual 849,00 €"
+   },
+   {
+    "url": "https://www.mediamarkt.es/es/product/_apple-iphone-16-pro-titanio-natural-128-gb-5g-63-oled-super-retina-xdr-chip-a18-pro-ios-1582183.html",
+    "precio_visto": "775,97 € (Prelovedphones, estado Excelente)"
+   }
+  ],
+  "nota": "Back Market, MediaMarkt (Prelovedphones) y PcComponentes (855,94 €)."
+ },
+ {
+  "modelo": "Samsung Galaxy S24",
+  "patron": "galaxy s24(?!.*(ultra|plus|\\+|fe))|s24(?! ?(ultra|plus|\\+|fe)).*samsung",
+  "categoria": "electronica",
+  "usado_min": 350,
+  "usado_max": 430,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/l/galaxy-s24/6eaba7d6-8f9b-415b-bc32-9cb0c22db4fe",
+    "precio_visto": "128 GB: 373,00 € (nuevo de referencia 817,21 €); 256 GB: 461 € y 578 €"
+   }
+  ],
+  "nota": "Solo una cifra clara para 128 GB. Confianza media-baja."
+ },
+ {
+  "modelo": "Samsung Galaxy S25",
+  "patron": "galaxy s25(?!.*(ultra|plus|\\+|edge|fe))|s25(?! ?(ultra|plus|\\+|edge|fe)).*samsung",
+  "categoria": "electronica",
+  "usado_min": 490,
+  "usado_max": 550,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/p/samsung-gb/31c8bb49-80d8-4224-a9fe-6fa06958564c",
+    "precio_visto": "128 GB azul oscuro: 501,00 € (nuevo 799 €); otros 519 € y 544 €"
+   }
+  ],
+  "nota": "Algunos anuncios de Back Market son de origen EE. UU. o Asia, con idioma distinto."
+ },
+ {
+  "modelo": "Samsung Galaxy A55",
+  "patron": "galaxy a55|a55 5g",
+  "categoria": "electronica",
+  "usado_min": 220,
+  "usado_max": 320,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/p/samsung-gb/2a612459-3a9b-49d2-9535-f5c67fcb4925",
+    "precio_visto": "256 GB azul oscuro: 293 € (nuevo 479 €); otros 256 GB: 326,25 € y 333,02 €"
+   },
+   {
+    "url": "https://www.backmarket.es/es-es/p/galaxy-a55",
+    "precio_visto": "listados entre 180 € y 352 €"
+   }
+  ],
+  "nota": "Confianza baja: no vi un precio de 128 GB, la horquilla es la de listados mezclados."
+ },
+ {
+  "modelo": "Samsung Galaxy A35",
+  "patron": "galaxy a35|a35 5g",
+  "categoria": "electronica",
+  "usado_min": 220,
+  "usado_max": 260,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/p/samsung-gb/2f1a6de5-8db5-4698-8b55-6195ab0ff3e7",
+    "precio_visto": "128 GB: 232,00 € (nuevo 429 €); otra ficha 128 GB: 248,00 €"
+   }
+  ],
+  "nota": "Back Market."
+ },
+ {
+  "modelo": "MacBook Air M1 (8GB/256GB)",
+  "patron": "macbook air.*m1|m1.*macbook air",
+  "categoria": "apple",
+  "usado_min": 480,
+  "usado_max": 620,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/p/macbook-air-2020-13-m1-de-con-cpu-de-8-nucleos-y-gpu-de-7-nucleos-8gb-ram-ssd-256gb-qwerty-ingles-us/b5ebc79d-0304-41a6-b1ae-d2a487afa11f",
+    "precio_visto": "545,00 € en un listado de Back Market"
+   },
+   {
+    "url": "https://www.refurb.me/es/refurbished/macbook/macbook-air/13-inch/sku/MGNA3",
+    "precio_visto": "Back Market 619 € (estado Regular); Excelente desde 635 € (512 GB)"
+   }
+  ],
+  "nota": "La versión con 16 GB de RAM sube a 779 €."
+ },
+ {
+  "modelo": "MacBook Air M2",
+  "patron": "macbook air.*m2|m2.*macbook air",
+  "categoria": "apple",
+  "usado_min": 600,
+  "usado_max": 750,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/l/macbook-air-m2/0909806d-cbb1-49fe-949f-0517c8c7843c",
+    "precio_visto": "665,00 € (nuevo 1519 €); otras configuraciones de 1219 € a 1800 €"
+   }
+  ],
+  "nota": "Confianza baja: solo una cifra con configuración incierta. Verificar."
+ },
+ {
+  "modelo": "MacBook Air M3 (13\", 8GB/256GB)",
+  "patron": "macbook air.*m3|m3.*macbook air",
+  "categoria": "apple",
+  "usado_min": 850,
+  "usado_max": 950,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/p/macbook-air-136-2024-m3-de-con-cpu-de-8-nucleos-y-gpu-de-8-nucleos-8gb-ram-ssd-256gb-qwerty-espanol/b303c32f-7ec2-4938-b227-d7946e5d818e",
+    "precio_visto": "895 € (nuevo 1299 €)"
+   },
+   {
+    "url": "https://www.refurb.me/es/refurbished/macbook/macbook-air/13.6-inch/sku/MRXN3",
+    "precio_visto": "925 € en estado Bueno (asgoodasnew)"
+   }
+  ],
+  "nota": "El modelo de 15\" y las versiones con 512 GB suben a 1000-1300 €."
+ },
+ {
+  "modelo": "MacBook Pro 14 M1 Pro",
+  "patron": "macbook pro.*m1 pro|m1 pro.*macbook pro",
+  "categoria": "apple",
+  "usado_min": 900,
+  "usado_max": 1200,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.refurb.me/es/refurbished/macbook/macbook-pro/14-inch/sku/MKGR3-158",
+    "precio_visto": "desde 921 € (512 GB/16 GB); 1199 € habitual en estado Bueno"
+   }
+  ],
+  "nota": "Con 1 TB/32 GB, Back Market pide 1499 €."
+ },
+ {
+  "modelo": "MacBook Pro 14 M3",
+  "patron": "macbook pro.*m3(?! ?(pro|max))|m3(?! ?(pro|max)).*macbook pro",
+  "categoria": "apple",
+  "usado_min": 1150,
+  "usado_max": 1300,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.refurb.me/es/refurbished/macbook/macbook-pro/14-inch/sku/MR7J3",
+    "precio_visto": "1200 € (Back Market, Excelente, 1 año de garantía); 1299 € en asgoodasnew"
+   }
+  ],
+  "nota": "M3 base 8 GB/512 GB. El M3 Pro cuesta 1450-1800 €."
+ },
+ {
+  "modelo": "Mac mini M2",
+  "patron": "mac ?mini.*m2(?! ?pro)|m2(?! ?pro).*mac ?mini",
+  "categoria": "apple",
+  "usado_min": 430,
+  "usado_max": 550,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.refurb.me/es/refurbished/mac-mini/sku/MMFJ3-03",
+    "precio_visto": "509 € (Regular), 551 € (Bueno); nuevo original 719 €"
+   },
+   {
+    "url": "https://www.backmarket.es/es-es/p/a2686-2023-m2-349-ghz-ssd-256-gb-8gb/d22b36e7-1c06-4f74-878c-d7dff650039f",
+    "precio_visto": "447,00 € (estado Muy bueno, 8 GB/256 GB)"
+   }
+  ],
+  "nota": "M2 base 8 GB/256 GB."
+ },
+ {
+  "modelo": "Mac mini M4",
+  "patron": "mac ?mini.*m4(?! ?pro)|m4(?! ?pro).*mac ?mini",
+  "categoria": "apple",
+  "usado_min": 700,
+  "usado_max": 800,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/p/mac-mini-finales-del-2024-m4-44-ghz-ssd-256-gb-16gb/4d0129b3-0ba5-495d-8e5e-c0e35fe598ea",
+    "precio_visto": "769,00 € (256 GB/16 GB); otra oferta 911 €"
+   },
+   {
+    "url": "https://www.refurb.me/es/refurbished/mac-mini/sku/MU9D3-51",
+    "precio_visto": "asgoodasnew 709 € (16 GB/256 GB, 7-oct-2026)"
+   }
+  ],
+  "nota": "M4 base 16 GB/256 GB."
+ },
+ {
+  "modelo": "iMac 24\" M1",
+  "patron": "imac.*m1|m1.*imac",
+  "categoria": "apple",
+  "usado_min": 800,
+  "usado_max": 980,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.refurb.me/es/refurbished/imac/24-inch/sku/MGPK3-03",
+    "precio_visto": "944 € hoy (512 GB azul); nuevo 1899 €"
+   },
+   {
+    "url": "https://www.backmarket.es/es-es/r/l/imac-m1/4b85640d-0968-4bc5-9d70-9728a3af306e",
+    "precio_visto": "256 GB azul 860,00 € (Excelente), 979 € desde; 512 GB verde 999 € (Regular)"
+   }
+  ],
+  "nota": "Refurb.me da precios de entre 529 y 895 € en listados recientes, sin más detalle."
+ },
+ {
+  "modelo": "iPad 10ª gen (64GB WiFi)",
+  "patron": "ipad (10|10a|10ª|10th|10 gen).*|ipad 2022",
+  "categoria": "apple",
+  "usado_min": 280,
+  "usado_max": 350,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/l/ipad-10-2022/deb3d6c1-5632-418d-85de-ef3e68f468af",
+    "precio_visto": "reacondicionado desde 303,00 €; fichas entre 303 € y 352 €"
+   }
+  ],
+  "nota": "Confianza media-baja; el snippet mezclaba una cifra de 108 € que descarté."
+ },
+ {
+  "modelo": "iPad Air M2 11\" 128GB WiFi",
+  "patron": "ipad air.*m2|m2.*ipad air",
+  "categoria": "apple",
+  "usado_min": 440,
+  "usado_max": 520,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/p/ipad-air-m2-11-2024-6a-generacion-128-gb-wifi-gris-espacial/0cdd00f6-cecb-4a4f-9440-8d1331203c86",
+    "precio_visto": "494,00 € (ahorra 205 € sobre nuevo)"
+   },
+   {
+    "url": "https://www.backmarket.es/es-es/p/ipad-air-m2-11-2024-6a-generacion-128-gb-wifi-azul/4fdfddba-1ead-43a5-8a93-4359b5ec3b1b",
+    "precio_visto": "451,44 € (nuevo 699 €)"
+   }
+  ],
+  "nota": "El de 13\" cuesta unos 700 €."
+ },
+ {
+  "modelo": "Apple Watch Series 9",
+  "patron": "apple watch.*(series ?9|serie 9|s9)|watch series 9",
+  "categoria": "apple",
+  "usado_min": 200,
+  "usado_max": 290,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/p/apple-watch-series-9-2023-gps-45-mm-aluminio-medianoche/5cfc7d5e-6f25-4465-b761-f3b01e7cc88a",
+    "precio_visto": "45 mm GPS aluminio medianoche: 241,00 €"
+   },
+   {
+    "url": "https://www.backmarket.es/es-es/p/apple-watch-series-9",
+    "precio_visto": "fichas entre 154 € y 373 €; GPS+Cellular 45 mm 285,12 €"
+   }
+  ],
+  "nota": "Confianza baja: depende de la talla (41/45 mm) y de GPS o Cellular."
+ },
+ {
+  "modelo": "AirPods Pro 2",
+  "patron": "airpods pro ?2|airpods pro (2|2ª|2a|segunda)",
+  "categoria": "apple",
+  "usado_min": 140,
+  "usado_max": 180,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/p/airpods-pro-2a-generacion-2024-estuche-de-carga-magsafe-usb-c/9a65b625-6322-4063-a965-8143138d5400",
+    "precio_visto": "181 € (nuevo 299 €)"
+   },
+   {
+    "url": "https://swappie.com/es/modelo/airpods-pro-2/",
+    "precio_visto": "179 € (USB-C, 24 meses de garantía); Lightning 159 € agotado"
+   },
+   {
+    "url": "https://www.refurb.me/es/refurbished/airpods/airpods-pro/2nd-gen/by-rebuy",
+    "precio_visto": "Excelente desde 179 €; eBay Refurbished regular 118 €, bueno 142 €"
+   }
+  ],
+  "nota": "Revisar que sea auténtico y la versión (Lightning o USB-C)."
+ },
+ {
+  "modelo": "PS5 estándar (825GB, con lector)",
+  "patron": "(ps5|playstation ?5)(?!.*(digital|pro|slim digital))",
+  "categoria": "electronica",
+  "usado_min": 450,
+  "usado_max": 600,
+  "nuevo_precintado": 550,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.backmarket.es/es-es/p/playstation-5-hdd-825-gb-blanco/e808b3f0-7a17-45f0-86fd-dfce2cc0e3ba",
+    "precio_visto": "599,00 € reacondicionado (nuevo 629,99 €)"
+   },
+   {
+    "url": "https://www.backmarket.es/es-es/p/playstation-5/7b0d7cf2-735b-4e69-b953-e4bceae3306b",
+    "precio_visto": "544,04 € (nuevo 549,99 €)"
+   }
+  ],
+  "nota": "Confianza baja: Back Market casi iguala al nuevo. Particulares venden más barato, sin fuente en España."
+ },
+ {
+  "modelo": "Nintendo Switch OLED",
+  "patron": "switch oled|oled.*switch",
+  "categoria": "electronica",
+  "usado_min": 190,
+  "usado_max": 260,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://es.wallapop.com/item/nintendo-switch-oled-1285327128",
+    "precio_visto": "anuncio estado como nuevo: 219 €"
+   },
+   {
+    "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-switch/consola/switch-oled-pokemon-scarlet-y-violet-edition/",
+    "precio_visto": "263,95 € (edición Pokémon, 3 años de garantía)"
+   }
+  ],
+  "nota": "Un solo anuncio de Wallapop visto."
+ },
+ {
+  "modelo": "Nintendo Switch 2",
+  "patron": "switch 2|switch2",
+  "categoria": "electronica",
+  "usado_min": 380,
+  "usado_max": 470,
+  "nuevo_precintado": 470,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.cashconverters.es/es/es/comprar/videojuegos-y-consolas/nintendo-switch-2/",
+    "precio_visto": "segunda mano de 390,95 € a unos 477 €; precio oficial 469,99 €"
+   }
+  ],
+  "nota": "Sellada: 470 € es el PVP citado por Cash Converters."
+ },
+ {
+  "modelo": "Steam Deck OLED 512GB",
+  "patron": "steam ?deck.*oled|oled.*steam ?deck",
+  "categoria": "electronica",
+  "usado_min": 480,
+  "usado_max": 580,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.powerplanetonline.com/es/steam-deck-oled-512gb-nvme-certificado-valve",
+    "precio_visto": "559 € (reacondicionado certificado Valve, PVP 898,99 €)"
+   },
+   {
+    "url": "https://www.geeknetic.es/Noticia/33350/Llevate-la-Steam-Deck-OLED-reacondicionada-y-certificada-por-Valve-por-459-euros.html",
+    "precio_visto": "459 € el 512 GB de Valve (2024, desfasado)"
+   }
+  ],
+  "nota": "Back Market tenía una ficha a 589 €."
+ },
+ {
+  "modelo": "DJI Mini 4 Pro",
+  "patron": "dji mini 4 pro|mini 4 pro",
+  "categoria": "electronica",
+  "usado_min": 500,
+  "usado_max": 650,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.mpb.com/en-eu/product/dji-mini-4-pro",
+    "precio_visto": "549 € (excelente), 529 € (como nuevo con RC-N2); mercado europeo"
+   },
+   {
+    "url": "https://store.dji.com/es/product/dji-mini-4-pro?set_region=ES",
+    "precio_visto": "549 € reacondicionado oficial con RC-N2 (según drohnen.de, 7-dic-2026)"
+   },
+   {
+    "url": "https://es.wallapop.com/electronica/drone-dji-mini",
+    "precio_visto": "anuncios de 150 € a 850 € (precios pedidos)"
+   }
+  ],
+  "nota": "Anuncios de Wallapop muy dispersos; el rango sale de MPB y la tienda de DJI."
+ },
+ {
+  "modelo": "Omega Seamaster Diver 300M",
+  "patron": "seamaster.*(300|diver)|diver 300",
+  "categoria": "relojes",
+  "usado_min": 3800,
+  "usado_max": 4500,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://wristler.eu/es/relojes/221190-omega-seamaster-diver-300-m",
+    "precio_visto": "ref. 210.32.42.20.01.001: 4.540 €"
+   },
+   {
+    "url": "https://relojes-especiales.com/threads/omega-seamaster-diver-300m-verde-master-chronometer-brazalate-caucho-full-set.585364/",
+    "precio_visto": "4.495 € (210.30.42.20.10.001, full set)"
+   }
+  ],
+  "nota": "La ref. antigua 2230.50 (39 mm) sale a 3.799 €. Precios pedidos, no Chrono24."
+ },
+ {
+  "modelo": "Omega Speedmaster Moonwatch Professional",
+  "patron": "speedmaster.*(moon|professional)|moonwatch",
+  "categoria": "relojes",
+  "usado_min": 6100,
+  "usado_max": 8000,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://wristler.eu/es/relojes/165585-omega-speedmaster-professional-moonwatch",
+    "precio_visto": "ref. 311.30.44 (2008): 6.100 €; ref. 310.30.42.50.01.002: 7.283 €"
+   },
+   {
+    "url": "https://www.wewatches.com/es/mercado/omega/speedmaster/omega-speedmaster-professional-moonwatch-31030425001001-excellent-full-set890687",
+    "precio_visto": "ref. 310.30.42.50.01.001 full set (mínimo ~7.950 €; 8.457 € la de 2024)"
+   }
+  ],
+  "nota": "Las versiones especiales superan los 30.000 € (no aplicar el patrón sin comprobar la ref.)."
+ },
+ {
+  "modelo": "Rolex Submariner Date (acero)",
+  "patron": "submariner",
+  "categoria": "relojes",
+  "usado_min": 9500,
+  "usado_max": 13000,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.collectorsquare.com/es/relojes/rolex/submariner/submariner-date/",
+    "precio_visto": "ref. 16610 entre 9.500 € y 11.000 €"
+   },
+   {
+    "url": "https://wristler.eu/es/relojes/174844-rolex-submariner-date",
+    "precio_visto": "126610LN 2023: 12.000 €; otra de 2026: oferta mínima 13.046 €"
+   }
+  ],
+  "nota": "PVP Rolex ~11.100 € según rolex.com/es-es. Si 'no date' (124060) puede bajar; no verificado."
+ },
+ {
+  "modelo": "Rolex Datejust 36 (acero)",
+  "patron": "datejust ?(36|126)|rolex datejust",
+  "categoria": "relojes",
+  "usado_min": 6800,
+  "usado_max": 11500,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://wristler.eu/es/relojes/212494-rolex-datejust-36",
+    "precio_visto": "126234 de 2021: 11.300 €; 116200 de 2017: oferta mínima 7.275 €; 16234 de 2000: 6.800 €"
+   },
+   {
+    "url": "https://www.luxurybazaar.com/brands/rolex/datejust-36/",
+    "precio_visto": "126200 de acero: 8.000-11.000 USD"
+   }
+  ],
+  "nota": "Muy dependiente de ref. y esfera. Los de oro o diamantes llegan a 13.000-15.000 €."
+ },
+ {
+  "modelo": "Cartier Tank Solo",
+  "patron": "tank solo",
+  "categoria": "relojes",
+  "usado_min": 2400,
+  "usado_max": 5450,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://wristler.eu/es/relojes/205674-cartier-tank-solo",
+    "precio_visto": "W5200002 de 2017: 5.450 €; W5200028 de 2016 con caja: 3.990 €"
+   },
+   {
+    "url": "https://www.careofcarl.com/en/cartier-pre-owned-tank-solo",
+    "precio_visto": "acero cuarzo con caja: 2.450 € (agotado)"
+   }
+  ],
+  "nota": "Horquilla muy ancha: cuarzo en la parte baja, automático en la alta."
+ },
+ {
+  "modelo": "Cartier Panthère (oro amarillo)",
+  "patron": "panth[eè]re",
+  "categoria": "relojes",
+  "usado_min": 11800,
+  "usado_max": 16000,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://wristler.eu/es/relojes/162642-cartier-panthere",
+    "precio_visto": "Panthère 1992 oro 18k con caja: 15.950 €; otro 8839 jumbo: 15.980 €"
+   },
+   {
+    "url": "https://www.collectorsquare.com/es/relojes/cartier/panthere/",
+    "precio_visto": "modelo grande oro amarillo ref. 887971: 11.800 €"
+   }
+  ],
+  "nota": "Un WGPN0009 mediano aparece con oferta mínima de 21.150 €. Si es de acero, el precio es mucho menor."
+ },
+ {
+  "modelo": "TAG Heuer Carrera",
+  "patron": "carrera",
+  "categoria": "relojes",
+  "usado_min": 2800,
+  "usado_max": 3850,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://wristler.eu/es/relojes/212757-tag-heuer-carrera-calibre-16",
+    "precio_visto": "CBN2A1AA 2023: 3.840 €; CAR208Z 2022: 3.320 €"
+   },
+   {
+    "url": "https://www.watchpatrol.net/es/listado/3478428/",
+    "precio_visto": "Carrera 42 mm CBN2011: 2.800 USD"
+   }
+  ],
+  "nota": "Un blog cita Chrono24 con 4.000-5.000 € para el CBS2210; no verificado."
+ },
+ {
+  "modelo": "Tudor Black Bay",
+  "patron": "tudor.*black bay|black bay",
+  "categoria": "relojes",
+  "usado_min": 3300,
+  "usado_max": 4950,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://wristler.eu/es/relojes/188574-tudor-black-bay",
+    "precio_visto": "Black Bay Pro 79470 usado: 3.350-3.650 €; M79230N de 2022: 3.440 €"
+   },
+   {
+    "url": "https://wristler.eu/es/relojes/207600-tudor-black-bay-chrono",
+    "precio_visto": "Black Bay Chrono 79360N usado: 4.942 €"
+   }
+  ],
+  "nota": "Parte baja: Pro y 3 agujas. Parte alta: Chrono."
+ },
+ {
+  "modelo": "Longines HydroConquest",
+  "patron": "hydroconquest",
+  "categoria": "relojes",
+  "usado_min": 1300,
+  "usado_max": 1900,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://wristler.eu/es/relojes/221549-longines-hydroconquest",
+    "precio_visto": "L3.779.4.96.6 con caja y papeles: 1.850 €; L3.741.4 (2018): 1.379 €"
+   }
+  ],
+  "nota": "Wristler indica que empiezan en algo más de 1.500 €."
+ },
+ {
+  "modelo": "Tesla Model 3 (2019)",
+  "patron": "tesla.*model 3|model 3.*tesla",
+  "categoria": "tesla",
+  "usado_min": 19000,
+  "usado_max": 24000,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.autouncle.es/es/coches-segunda-mano/Tesla/Model%203/y-2019",
+    "precio_visto": "2019: 18.976-26.990 €, media 22.829 €, 137.000 km"
+   },
+   {
+    "url": "https://carnovo.com/es/stock/tesla/model-3",
+    "precio_visto": "Standard Plus RWD 2019, 138.000 km: 20.990 €"
+   }
+  ],
+  "nota": "Para Model 3 filtrar el año por el título o la matrícula, el patrón no lo distingue. Performance: ~29.990 € en Wallapop."
+ },
+ {
+  "modelo": "Tesla Model 3 (2021)",
+  "patron": "tesla.*model 3|model 3.*tesla",
+  "categoria": "tesla",
+  "usado_min": 21000,
+  "usado_max": 25000,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://carnovo.com/es/stock/tesla/model-3",
+    "precio_visto": "2021 Gran Autonomía 4WD, 81.793 km: 23.490 €; RWD, 100.215 km: 21.990 €"
+   }
+  ],
+  "nota": "Dos anuncios de Carnovo y la media de coches.net (27.646 € para todos los años)."
+ },
+ {
+  "modelo": "Tesla Model 3 (2023)",
+  "patron": "tesla.*model 3|model 3.*tesla",
+  "categoria": "tesla",
+  "usado_min": 24000,
+  "usado_max": 31000,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.motor.es/tesla-model-3-segunda-mano",
+    "precio_visto": "Long Range 08/2023, 56.735 km: 31.999 €"
+   },
+   {
+    "url": "https://carnovo.com/es/stock/tesla/model-3",
+    "precio_visto": "RWD 2023: 23.990 € (75.110 km) y 25.790 € (89.496 km)"
+   }
+  ],
+  "nota": "Los precios dependen mucho de km y versión."
+ },
+ {
+  "modelo": "Tesla Model Y (2022)",
+  "patron": "tesla.*model y|model y.*tesla",
+  "categoria": "tesla",
+  "usado_min": 29000,
+  "usado_max": 36000,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.autouncle.es/es/coches-segunda-mano/Tesla/Model%20Y",
+    "precio_visto": "2022: 29.960-38.990 €, media 34.416 €, 74.200 km"
+   },
+   {
+    "url": "https://carnovo.com/es/stock/tesla/model-y",
+    "precio_visto": "RWD 2022, 93.101 km: 26.990 €"
+   }
+  ],
+  "nota": "El mínimo lo marca un RWD con muchos km (26.990 €). Usé 29.000 € como suelo conservador."
+ },
+ {
+  "modelo": "Tesla Model Y (2024)",
+  "patron": "tesla.*model y|model y.*tesla",
+  "categoria": "tesla",
+  "usado_min": 32000,
+  "usado_max": 38000,
+  "nuevo_precintado": 0,
+  "unidad": "€",
+  "fuentes": [
+   {
+    "url": "https://www.autouncle.es/es/coches-segunda-mano/Tesla/Model%20Y/y-2024",
+    "precio_visto": "RWD 2024, 44.370 km: 32.637 €; Gran Autonomía 4WD: 33.490-38.890 €"
+   },
+   {
+    "url": "https://www.coches.com/coches-segunda-mano/tesla-model-y.htm",
+    "precio_visto": "Gran Autonomía 4WD 2024, 13.300 km: 35.900 €"
+   }
+  ],
+  "nota": "Tres cifras de coches.com, AutoUncle y Wallapop."
+ },
+ {
+  "modelo": "Oro 18k (valor de mercado)",
+  "patron": "oro (de )?18 ?(k|kt|quilates)|18 ?k.*oro|750",
+  "categoria": "oro",
+  "usado_min": 83,
+  "usado_max": 83,
+  "nuevo_precintado": 0,
+  "unidad": "€/g",
+  "fuentes": [
+   {
+    "url": "https://meltvalue.com/es/precio-del-oro",
+    "precio_visto": "gramo 18k: 82,99 € (10/12/2026, 20:54 hora de Madrid); 24k 104,51 € a 26/11"
+   }
+  ],
+  "nota": "Es el valor de mercado del metal, un techo. Compro-oro pagan menos y no encontré cifra verificada de lo que pagan (descartada una de 32-48 €/g)."
+ }
+]

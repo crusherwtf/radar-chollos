@@ -48,15 +48,17 @@ def tabla():
     return _cache
 
 
-def referencia(texto):
-    """Fila de la tabla de reventa que encaja con el texto (la más específica: patrón más largo), o None."""
-    filas = [e for e in tabla() if e.get("unidad", "€") == "€" and e["_rx"].search(texto or "")]
+def referencia(texto, categoria=None):
+    """Fila de la tabla de reventa que encaja con el texto (la más específica: patrón más largo), o None.
+    Con categoria, solo filas de esa categoría (un «carrera» en un portátil no es un TAG Heuer)."""
+    filas = [e for e in tabla() if e.get("unidad", "€") == "€" and e["_rx"].search(texto or "")
+             and (categoria is None or e.get("categoria") == categoria)]
     return max(filas, key=lambda e: len(e["patron"])) if filas else None
 
 
-def reventa(texto, uds=1, estado=None):
+def reventa(texto, uds=1, estado=None, categoria=None):
     """(min, max, fila) de reventa estimada para todas las unidades, o None si el modelo no está en la tabla."""
-    e = referencia(texto)
+    e = referencia(texto, categoria)
     if not e:
         return None
     lo, hi = e["usado_min"], e["usado_max"]
@@ -74,9 +76,9 @@ def eur(n):
     return f"{n:,.0f} €".replace(",", ".")
 
 
-def linea_reventa(texto, uds, estado, coste_total):
+def linea_reventa(texto, uds, estado, coste_total, categoria=None):
     """Línea «💰 Reventa…» para el aviso, o '' si el modelo no está en la tabla."""
-    r = reventa(texto, uds, estado)
+    r = reventa(texto, uds, estado, categoria)
     if not r:
         return ""
     lo, hi, e = r

@@ -70,7 +70,7 @@ def texto_aviso(id_sub, gen, b, ev, item):
     est = V.estado_texto(desc)
     if est:
         lin.append(f"🏷️ {est}")
-    rv = V.linea_reventa(desc, 1, est, ev["puja"] or 0) if ev["puja"] is not None else ""
+    rv = V.linea_reventa(desc, 1, est, ev["puja"] or 0, ev["categoria"]) if ev["puja"] is not None else ""
     if rv:
         lin.append(rv)
     if lugar:
