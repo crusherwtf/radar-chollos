@@ -842,6 +842,11 @@
    "estado": "EJ",
    "fin": "21/12/2026"
   },
+  "SUB-AT-2026-26R4686002006": {
+   "avisados": [],
+   "estado": "PU",
+   "fin": ""
+  },
   "SUB-AT-2026-26R4686002047": {
    "avisados": [],
    "estado": "EJ",
@@ -979,10 +984,20 @@
    "estado": "PU",
    "fin": ""
   },
+  "SUB-JV-2026-270221": {
+   "avisados": [],
+   "estado": "PU",
+   "fin": ""
+  },
   "SUB-NN-2026-1656077": {
    "avisados": [],
    "estado": "EJ",
    "fin": "14/12/2026"
+  },
+  "SUB-NN-2026-1656081": {
+   "avisados": [],
+   "estado": "PU",
+   "fin": ""
   },
   "SUB-NN-2026-1666077": {
    "avisados": [],
@@ -998,6 +1013,11 @@
    "avisados": [],
    "estado": "EJ",
    "fin": "14/12/2026"
+  },
+  "SUB-RC-2026-4690000146938": {
+   "avisados": [],
+   "estado": "PU",
+   "fin": ""
   }
  }
 }
