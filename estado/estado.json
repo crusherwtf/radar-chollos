@@ -705,8 +705,8 @@
   },
   "SUB-AT-2026-26R4686002006": {
    "avisados": [],
-   "estado": "PU",
-   "fin": ""
+   "estado": "EJ",
+   "fin": "07/01/2027"
   },
   "SUB-AT-2026-26R4686002047": {
    "avisados": [],
@@ -735,8 +735,8 @@
   },
   "SUB-JA-2026-268898": {
    "avisados": [],
-   "estado": "PU",
-   "fin": ""
+   "estado": "EJ",
+   "fin": "07/01/2027"
   },
   "SUB-JA-2026-268924": {
    "avisados": [],
@@ -772,13 +772,13 @@
   },
   "SUB-JA-2026-270048": {
    "avisados": [],
-   "estado": "PU",
-   "fin": ""
+   "estado": "EJ",
+   "fin": "07/01/2027"
   },
   "SUB-JC-2026-257099": {
    "avisados": [],
-   "estado": "PU",
-   "fin": ""
+   "estado": "EJ",
+   "fin": "2027-01-07T18:00:00+01:00"
   },
   "SUB-JC-2026-261156": {
    "avisados": [],
@@ -797,23 +797,18 @@
   },
   "SUB-JC-2026-267324": {
    "avisados": [],
-   "estado": "PU",
-   "fin": ""
+   "estado": "EJ",
+   "fin": "2027-01-07T18:00:00+01:00"
   },
   "SUB-JC-2026-269728": {
    "avisados": [],
-   "estado": "PU",
-   "fin": ""
+   "estado": "EJ",
+   "fin": "2027-01-07T18:00:00+01:00"
   },
   "SUB-JV-2026-269216": {
    "avisados": [],
    "estado": "EJ",
    "fin": "21/12/2026"
-  },
-  "SUB-JV-2026-269362": {
-   "avisados": [],
-   "estado": "EJ",
-   "fin": "2026-12-16T18:00:00+01:00"
   },
   "SUB-JV-2026-269498": {
    "avisados": [],
@@ -827,13 +822,13 @@
   },
   "SUB-JV-2026-270221": {
    "avisados": [],
-   "estado": "PU",
-   "fin": ""
+   "estado": "EJ",
+   "fin": "07/01/2027"
   },
   "SUB-NN-2026-1656081": {
    "avisados": [],
-   "estado": "PU",
-   "fin": ""
+   "estado": "EJ",
+   "fin": "2027-01-07T18:00:00+01:00"
   },
   "SUB-NN-2026-1676076": {
    "avisados": [],
@@ -842,8 +837,8 @@
   },
   "SUB-RC-2026-4690000146938": {
    "avisados": [],
-   "estado": "PU",
-   "fin": ""
+   "estado": "EJ",
+   "fin": "07/01/2027"
   }
  }
 }
