@@ -758,6 +758,11 @@
    "estado": "PU",
    "fin": ""
   },
+  "SUB-JV-2026-270526": {
+   "avisados": [],
+   "estado": "PU",
+   "fin": ""
+  },
   "SUB-NN-2026-1656081": {
    "avisados": [],
    "estado": "EJ",
@@ -772,6 +777,16 @@
    "avisados": [],
    "estado": "EJ",
    "fin": "2026-12-23T18:00:00+01:00"
+  },
+  "SUB-RC-2026-0025V20260092": {
+   "avisados": [],
+   "estado": "PU",
+   "fin": ""
+  },
+  "SUB-RC-2026-0025V20260094": {
+   "avisados": [],
+   "estado": "PU",
+   "fin": ""
   },
   "SUB-RC-2026-007120261201": {
    "avisados": [],
