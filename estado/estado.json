@@ -596,11 +596,6 @@
    "fin": "2026-12-21T18:00:00+01:00",
    "recordado": true
   },
-  "SUB-AT-2026-26R1586002025": {
-   "avisados": [],
-   "estado": "EJ",
-   "fin": "21/12/2026"
-  },
   "SUB-AT-2026-26R2886002064": {
    "avisados": [],
    "estado": "EJ",
@@ -611,20 +606,10 @@
    "estado": "EJ",
    "fin": "2026-12-21T18:00:00+01:00"
   },
-  "SUB-AT-2026-26R2886002072": {
-   "avisados": [],
-   "estado": "EJ",
-   "fin": "21/12/2026"
-  },
   "SUB-AT-2026-26R2886002073": {
    "avisados": [],
    "estado": "EJ",
    "fin": "28/12/2026"
-  },
-  "SUB-AT-2026-26R2886002074": {
-   "avisados": [],
-   "estado": "EJ",
-   "fin": "21/12/2026"
   },
   "SUB-AT-2026-26R3086002028": {
    "avisados": [],
@@ -651,40 +636,10 @@
    "estado": "EJ",
    "fin": "11/01/2027"
   },
-  "SUB-AT-2026-26R4186002068": {
-   "avisados": [],
-   "estado": "EJ",
-   "fin": "21/12/2026"
-  },
-  "SUB-AT-2026-26R4186002083": {
-   "avisados": [],
-   "estado": "EJ",
-   "fin": "21/12/2026"
-  },
   "SUB-AT-2026-26R4186002092": {
    "avisados": [],
    "estado": "EJ",
    "fin": "05/01/2027"
-  },
-  "SUB-AT-2026-26R4586002055": {
-   "avisados": [],
-   "estado": "EJ",
-   "fin": "21/12/2026"
-  },
-  "SUB-AT-2026-26R4586002056": {
-   "avisados": [],
-   "estado": "EJ",
-   "fin": "21/12/2026"
-  },
-  "SUB-AT-2026-26R4586002057": {
-   "avisados": [],
-   "estado": "EJ",
-   "fin": "21/12/2026"
-  },
-  "SUB-AT-2026-26R4586002058": {
-   "avisados": [],
-   "estado": "EJ",
-   "fin": "21/12/2026"
   },
   "SUB-AT-2026-26R4686002006": {
    "avisados": [],
@@ -705,11 +660,6 @@
    "avisados": [],
    "estado": "EJ",
    "fin": "28/12/2026"
-  },
-  "SUB-JA-2026-261659": {
-   "avisados": [],
-   "estado": "EJ",
-   "fin": "21/12/2026"
   },
   "SUB-JA-2026-266851": {
    "avisados": [],
@@ -738,11 +688,6 @@
    "estado": "EJ",
    "fin": "2026-12-21T18:00:00+01:00",
    "recordado": true
-  },
-  "SUB-JA-2026-269636": {
-   "avisados": [],
-   "estado": "EJ",
-   "fin": "21/12/2026"
   },
   "SUB-JA-2026-269776": {
    "avisados": [],
@@ -803,16 +748,6 @@
    "avisados": [],
    "estado": "EJ",
    "fin": "2027-01-07T18:00:00+01:00"
-  },
-  "SUB-JV-2026-269216": {
-   "avisados": [],
-   "estado": "EJ",
-   "fin": "21/12/2026"
-  },
-  "SUB-JV-2026-269498": {
-   "avisados": [],
-   "estado": "EJ",
-   "fin": "21/12/2026"
   },
   "SUB-JV-2026-270032": {
    "avisados": [],
